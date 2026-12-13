@@ -91,7 +91,10 @@ a:hover { text-decoration-thickness: 2px; }
   font-weight: 600;
 }
 
-.navigation li a:hover { color: var(--paper); text-decoration: underline; }
+.navigation li a:hover, .navigation a[aria-current="page"] {
+  color: var(--paper);
+  text-decoration: underline;
+}
 
 .identity {
   font-size: 1.4rem;
@@ -234,15 +237,28 @@ h2 {
   margin-top: clamp(1.8rem, 4vw, 3rem);
 }
 
-.archive-list {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
-  gap: 0 2rem;
-  margin: 1rem 0 0;
-  padding-inline-start: 1.25rem;
+.archive-heading { padding-block: clamp(1.75rem, 5vw, 3rem) 1.5rem; }
+.archive-heading p { margin: 0.75rem 0 0; color: var(--muted); }
+
+.archive-index ul {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: clamp(1rem, 3vw, 2rem);
+  margin: 0.8rem 0 0;
+  padding: 0;
+  list-style: none;
 }
 
-.archive-list li { padding-block: 0.35rem; }
+.archive-index a, .archive-entry-link {
+  display: inline-block;
+  min-height: 2.75rem;
+  padding-block: 0.55rem;
+  font-weight: 650;
+}
+
+.archive-links { margin: 0.75rem 0 0; padding-inline-start: 1.25rem; }
+.archive-links li { padding: 0.45rem 0; }
+.archive-link-status { display: block; color: var(--muted); font-size: 0.875rem; }
 
 .about {
   display: grid;

@@ -1,30 +1,10 @@
-const sectionIds = {
-  top: "topp",
-  content: "innhold",
-  practicalInfo: "praktisk",
-  notices: "meldinger",
-  archive: "arkiv",
-  photos: "bilder",
-  board: "styret",
-  about: "om-borettslaget",
-} as const;
+import Link from "next/link";
+import SiteHeader, { sectionIds } from "./site-header";
 
 export default function Home() {
   return (
     <>
-      <a className="skip" href={`#${sectionIds.content}`}>Hopp til innhold</a>
-      <header className="header" id={sectionIds.top} tabIndex={-1}>
-        <nav aria-label="Hovedmeny" className="shell navigation">
-          <a className="identity" href={`#${sectionIds.top}`}>Slettabo</a>
-          <ul>
-            <li><a href={`#${sectionIds.practicalInfo}`}>Praktisk info</a></li>
-            <li><a href={`#${sectionIds.notices}`}>Meldinger</a></li>
-            <li><a href={`#${sectionIds.archive}`}>Arkiv</a></li>
-            <li><a href={`#${sectionIds.photos}`}>Bilder</a></li>
-            <li><a href={`#${sectionIds.board}`}>Styret</a></li>
-          </ul>
-        </nav>
-      </header>
+      <SiteHeader />
       <main className="shell" id={sectionIds.content} tabIndex={-1}>
         <section className="intro" aria-labelledby="sidetittel">
           <div className="intro-content">
@@ -73,14 +53,8 @@ export default function Home() {
         </div>
         <section className="resident-info archive" id={sectionIds.archive} aria-labelledby="arkiv-tittel" tabIndex={-1}>
           <h2 id="arkiv-tittel">Arkiv</h2>
-          <p>Dokumenter legges ut etter gjennomgang.</p>
-          <ul className="archive-list">
-            <li id="nyhetsbrev" tabIndex={-1}>Beboerinfoer</li>
-            <li>Reglement</li>
-            <li>Vedtekter</li>
-            <li>Årsmeldinger</li>
-            <li>Annen informasjon</li>
-          </ul>
+          <p id="nyhetsbrev" tabIndex={-1}>Beboerinfoer, reglement, vedtekter, årsmeldinger og annen informasjon.</p>
+          <Link className="archive-entry-link" href="/arkiv/">Gå til arkivet</Link>
         </section>
         <section className="resident-info" id={sectionIds.photos} aria-labelledby="bilder-tittel" tabIndex={-1}>
           <h2 id="bilder-tittel">Bilder</h2>
