@@ -4,9 +4,9 @@ Tidlig skisse til en enkel beboerside: beskjeder fra styret, nyhetsbrev og konta
 
 ## Lokal oppstart
 
-Krever Node.js 22 eller nyere og npm. Fra prosjektmappen: `npm ci`, deretter `npm run dev`. I IntelliJ åpner du mappen som eget prosjekt og velger **Start slettabo**. Begge bruker port 3152 og [http://127.0.0.1:3152/slettabo/](http://127.0.0.1:3152/slettabo/).
+Bruk Node.js-versjonen i `.node-version` og npm-versjonen i `package.json`. Kjør `npm ci` og deretter `npm run dev` fra prosjektmappen. I IntelliJ velger du samme Node.js-versjon som prosjekttolk og starter **Start slettabo**. Forhåndsvisningen ligger på [http://127.0.0.1:3152/](http://127.0.0.1:3152/), som sender deg videre til `/slettabo/`.
 
-- `app/`: Next.js 16, React 19, TypeScript og vanlig CSS.
+- `app/` inneholder Next.js, React, TypeScript og CSS. Turbopack brukes både lokalt og til produksjonsbygget.
 - `npm run lint`: lokal kodekontroll. `npm run build`: statisk eksport til `out/`.
 - `.github/workflows/pages.yml`: bygger og publiserer fra en bevisst push til `main` etter at GitHub Actions er valgt som Pages-kilde.
 
