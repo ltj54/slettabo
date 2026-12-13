@@ -1,0 +1,15 @@
+# Slettabo
+
+Tidlig skisse til en enkel beboerside: beskjeder fra styret, nyhetsbrev og kontakt. Skissen inneholder ikke ekte dokumenter, kontaktkanaler eller skjemaer.
+
+## Lokal oppstart
+
+Krever Node.js 22 eller nyere og npm. Fra prosjektmappen: `npm ci`, deretter `npm run dev`. I IntelliJ åpner du mappen som eget prosjekt og velger **Start slettabo**. Begge bruker port 3152 og [http://127.0.0.1:3152/slettabo/](http://127.0.0.1:3152/slettabo/).
+
+- `app/`: Next.js 16, React 19, TypeScript og vanlig CSS.
+- `npm run lint`: lokal kodekontroll. `npm run build`: statisk eksport til `out/`.
+- `.github/workflows/pages.yml`: bygger og publiserer fra en bevisst push til `main` etter at GitHub Actions er valgt som Pages-kilde.
+
+Repository: [ltj54/slettabo](https://github.com/ltj54/slettabo). Forhåndsvisning: [ltj54.github.io/slettabo/](https://ltj54.github.io/slettabo/). Første publisering krever én kontrollert commit og push. Senere arbeid forblir lokalt frem til Lars uttrykkelig ber om commit og push. Endelig domene krever nytt bygg med riktig base path og en separat beslutning om hosting og DNS.
+
+Interne dokumenter (`KRAVSPESIFIKASJON.md`, `AVTALEUTKAST_NETTSIDE_OG_DRIFT.md`) og mappen `private/` er lokale og ignoreres av Git. Private nyhetsbrev, e-poster, mottakerlister, kontoopplysninger, fakturaer og passord skal ikke ligge i repositoryet eller i den offentlige forhåndsvisningen.
