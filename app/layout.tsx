@@ -4,7 +4,7 @@ import "./styles.css";
 
 export const metadata: Metadata = {
   title: "Slettabo – forhåndsvisning",
-  description: "Tidlig skisse til borettslagets nettside med styremeldinger, nyhetsbrev og kontaktinformasjon.",
+  description: "Praktisk beboerinfo, styremeldinger og nyhetsbrev for Slettaelva borettslag.",
   robots: { index: false, follow: false },
 };
 
