@@ -8,7 +8,9 @@
   },
   "scripts": {
     "dev": "next dev -H 127.0.0.1 --port 3152",
+    "predev": "node scripts/generate-search-index.mjs",
     "build": "next build",
+    "prebuild": "node scripts/generate-search-index.mjs",
     "lint": "eslint app next.config.ts"
   },
   "dependencies": {

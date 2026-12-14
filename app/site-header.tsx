@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import logo from "./logo-slettaelva-liggende.jpeg";
+import SiteSearch from "./site-search";
 import StickyHeader from "./sticky-header";
 
 export const sectionIds = {
@@ -49,6 +50,7 @@ export default function SiteHeader({ archiveCurrent }: { readonly archiveCurrent
               return <li key={item.label}>{link}</li>;
             })}
           </ul>
+          <SiteSearch />
         </nav>
       </StickyHeader>
     </>
