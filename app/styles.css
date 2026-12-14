@@ -329,6 +329,7 @@ h2 {
 
 .archive-heading { padding-block: clamp(1.75rem, 5vw, 3rem) 1.5rem; }
 .archive-heading p { margin: 0.75rem 0 0; color: var(--muted); }
+.archive-heading .archive-draft-note { max-width: 68ch; margin-top: 1rem; padding: 0.9rem 1rem; border-inline-start: 0.25rem solid var(--accent); background: #fff; box-shadow: 0 0.2rem 0.8rem rgb(23 37 54 / 5%); }
 .archive-heading .intro-link { margin-top: 1.25rem; }
 
 .archive-index ul {

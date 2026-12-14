@@ -51,6 +51,7 @@ export default function ArchivePage() {
         <div className="archive-heading">
           <h1>Arkiv</h1>
           <p>Arkiv og lenker fra den gamle nettsiden.</p>
+          <p className="archive-draft-note"><strong>Arbeidskladd:</strong> Arkivoversikten er ikke ferdig. Mange lenker og oppføringer skal kontrolleres, rettes og ryddes før innholdet er klart.</p>
           <p>
             {index.entries.length} lenker, {brokenCount} virker ikke og {unknownCount} kunne ikke bekreftes.{" "}
             Sist sjekket <time dateTime={index.checkedOn}>{index.checkedOn.split("-").reverse().join(".")}</time>.
