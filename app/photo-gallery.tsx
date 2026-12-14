@@ -7,6 +7,7 @@ import auroraHouse from "./nordlys-over-bolig.webp";
 import rowHouse from "./rekkehus.webp";
 import auroraNeighborhood from "./nordlys-boligfelt.webp";
 import houseWithLights from "./bolig-med-lys.webp";
+import visitPhoto from "./hus-med-besok.webp";
 
 const photos = [
   { src: winterPhoto, alt: "Nordlys over snødekte boliger på Slettaelva" },
@@ -14,6 +15,7 @@ const photos = [
   { src: rowHouse, alt: "Gult rekkehus med balkong på Slettaelva" },
   { src: auroraNeighborhood, alt: "Grønt nordlys over boligfeltet" },
   { src: houseWithLights, alt: "Blå bolig med lysslynge langs taket" },
+  { src: visitPhoto, alt: "Besøkende med hunder ved et blått hus i borettslaget" },
 ];
 
 export default function PhotoGallery({ hero = false }: { readonly hero?: boolean }) {
