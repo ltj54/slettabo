@@ -19,29 +19,30 @@ const navigation = [
   { label: "Styret", section: sectionIds.board },
 ] as const;
 
-export default function SiteHeader({ onArchivePage = false }: { onArchivePage?: boolean }) {
+export default function SiteHeader({ archiveCurrent }: { readonly archiveCurrent?: "page" | "location" }) {
   return (
     <>
       <a className="skip" href={`#${sectionIds.content}`}>Hopp til innhold</a>
       <header className="header" id={sectionIds.top} tabIndex={-1}>
         <nav aria-label="Hovedmeny" className="shell navigation">
-          {onArchivePage ? (
+          {archiveCurrent ? (
             <Link className="identity" href="/">Slettabo</Link>
           ) : (
             <a className="identity" href={`#${sectionIds.top}`}>Slettabo</a>
           )}
           <ul>
-            {navigation.map((item) => (
-              <li key={item.label}>
-                {"path" in item ? (
-                  <Link href={item.path} aria-current={onArchivePage ? "page" : undefined}>{item.label}</Link>
-                ) : onArchivePage ? (
-                  <Link href={`/#${item.section}`}>{item.label}</Link>
-                ) : (
-                  <a href={`#${item.section}`}>{item.label}</a>
-                )}
-              </li>
-            ))}
+            {navigation.map((item) => {
+              let link;
+              if ("path" in item) {
+                link = <Link href={item.path} aria-current={archiveCurrent}>{item.label}</Link>;
+              } else if (archiveCurrent) {
+                link = <Link href={`/#${item.section}`}>{item.label}</Link>;
+              } else {
+                link = <a href={`#${item.section}`}>{item.label}</a>;
+              }
+
+              return <li key={item.label}>{link}</li>;
+            })}
           </ul>
         </nav>
       </header>

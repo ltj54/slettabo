@@ -58,7 +58,7 @@ export default async function ArchivePage() {
 
   return (
     <>
-      <SiteHeader onArchivePage />
+      <SiteHeader archiveCurrent="page" />
       <main className="shell" id={sectionIds.content} tabIndex={-1}>
         <div className="archive-heading">
           <h1>Arkiv</h1>
@@ -71,7 +71,7 @@ export default async function ArchivePage() {
               </p>
             </>
           ) : (
-            <p>Godkjente dokumenter legges ut her etter gjennomgang.</p>
+            <p>Her finner du reglementet. Flere arkivdokumenter kommer etter gjennomgang.</p>
           )}
           <nav className="archive-index" aria-label="Arkivkategorier">
             <ul>
@@ -86,6 +86,9 @@ export default async function ArchivePage() {
           return (
             <section className="resident-info" key={id} id={id} aria-labelledby={`${id}-tittel`} tabIndex={-1}>
               <h2 id={`${id}-tittel`}>{title}</h2>
+              {id === "reglement" && (
+                <Link className="archive-entry-link" href="/arkiv/reglement/">Se husordensreglementet</Link>
+              )}
               {links.length > 0 && (
                 <ul className="archive-links">
                   {links.map((entry, position) => {

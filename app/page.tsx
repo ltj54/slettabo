@@ -11,7 +11,10 @@ export default function Home() {
             <p className="draft">Forhåndsvisning</p>
             <h1 id="sidetittel">Informasjon for beboere</h1>
             <p className="intro-summary">Praktisk informasjon, beskjeder fra styret og nyhetsbrev for beboere i Slettaelva borettslag.</p>
-            <a className="intro-link" href={`#${sectionIds.practicalInfo}`}>Se praktisk info</a>
+            <div className="intro-actions">
+              <a className="intro-link" href={`#${sectionIds.practicalInfo}`}>Se praktisk info</a>
+              <Link className="archive-entry-link" href="/arkiv/reglement/">Se borettslagets reglement</Link>
+            </div>
           </div>
           <div className="intro-placeholder">[Bilde kommer]</div>
         </section>
@@ -47,8 +50,13 @@ export default function Home() {
           </section>
           <section id={sectionIds.board} aria-labelledby="styretittel" tabIndex={-1}>
             <h2 id="styretittel">Kontakt styret</h2>
-            <p>Her kommer kontaktinformasjon til styret i borettslaget.</p>
-            <p className="section-status">Kontaktinformasjon kommer</p>
+            <address className="postal-address">
+              <strong>Postadresse</strong><br />
+              Slettaelva borettslag<br />
+              Postboks 6156 Stakkevollan<br />
+              9291 Tromsø
+            </address>
+            <p className="section-status">Felles e-postadresse legges ut når videresendingen er testet.</p>
           </section>
         </div>
         <section className="resident-info archive" id={sectionIds.archive} aria-labelledby="arkiv-tittel" tabIndex={-1}>
@@ -63,9 +71,10 @@ export default function Home() {
         <section className="resident-info about" id={sectionIds.about} aria-labelledby="om-tittel" tabIndex={-1}>
           <h2 id="om-tittel">Om Slettaelva borettslag</h2>
           <div>
-            <p>Borettslaget ligger på Kvaløysletta, rundt 12 kilometer fra Tromsø sentrum. De 75 boligene i Kantarellvegen og Tirilbakken var klare for innflytting i 1988.</p>
+            <p>Borettslaget ble stiftet 16. juli 1987 og ligger på Kvaløysletta, rundt 12 kilometer fra Tromsø sentrum. De 75 boligene i Kantarellvegen og Tirilbakken var klare for innflytting i 1988.</p>
             <p>Boligene fordeler seg på 7 toromsleiligheter på rundt 60 m², 13 treromsleiligheter på rundt 90 m² og 55 fireroms rekkehus på omtrent 110–130 m².</p>
             <p>Fra boligfeltet er det utsikt over Sandnessundet mot Tromsøya. Feltet har lekeplass og felles uteområder, med kort vei til skole, barnehager og lysløype.</p>
+            <p>Organisasjonsnummeret er <a href="https://virksomhet.brreg.no/nb/oppslag/enheter/944528393">944 528 393 (Brønnøysundregistrene)</a>. Forretningsfører er <a href="https://www.bonord.no/">Boligbyggelaget Nord (Bonord)</a>.</p>
             <p>Du kan også finne informasjon fra borettslaget i gruppen <a href="https://www.facebook.com/groups/slettaelvaborettslag/">Slettaelva borettslag på Facebook</a>.</p>
           </div>
         </section>

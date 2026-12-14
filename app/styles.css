@@ -91,7 +91,7 @@ a:hover { text-decoration-thickness: 2px; }
   font-weight: 600;
 }
 
-.navigation li a:hover, .navigation a[aria-current="page"] {
+.navigation li a:hover, .navigation a[aria-current] {
   color: var(--paper);
   text-decoration: underline;
 }
@@ -138,6 +138,13 @@ h2 {
   margin-block: 1rem 1.35rem;
   color: var(--muted);
   font-size: clamp(1rem, 1.4vw, 1.125rem);
+}
+
+.intro-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 1.25rem;
 }
 
 .intro-link {
@@ -225,6 +232,12 @@ h2 {
   margin: 0.55rem 0 1rem;
 }
 
+.postal-address {
+  margin: 0.55rem 0 1rem;
+  color: var(--muted);
+  font-style: normal;
+}
+
 .board .section-status {
   margin: auto 0 0;
   padding-top: 0.7rem;
@@ -239,6 +252,7 @@ h2 {
 
 .archive-heading { padding-block: clamp(1.75rem, 5vw, 3rem) 1.5rem; }
 .archive-heading p { margin: 0.75rem 0 0; color: var(--muted); }
+.archive-heading .intro-link { margin-top: 1.25rem; }
 
 .archive-index ul {
   display: flex;
