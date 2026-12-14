@@ -27,17 +27,23 @@ export default function PhotoGallery({ hero = false }: { readonly hero?: boolean
 
   return (
     <>
-      <div className={hero ? "intro-photo" : "photo-gallery"}>
-        {(hero ? photos.slice(0, 1) : photos).map(({ src, alt }, index) => (
+      {hero ? (
+        <div className="intro-photo" aria-hidden="true">
+          <Image src={photos[0].src} alt="" fill priority sizes="100vw" />
+        </div>
+      ) : (
+      <div className="photo-gallery">
+        {photos.slice(1).map(({ src, alt }, index) => (
           <button className="photo-trigger" key={alt} type="button" onClick={(event) => {
             trigger.current = event.currentTarget;
-            setCurrent(index);
+            setCurrent(index + 1);
             dialog.current?.showModal();
           }}>
-            <Image src={src} alt={`Vis i stort format: ${alt}`} loading={hero ? "eager" : "lazy"} />
+            <Image src={src} alt={`Vis i stort format: ${alt}`} loading="lazy" />
           </button>
         ))}
       </div>
+      )}
       <dialog className="photo-dialog" ref={dialog} aria-label="Bildevisning" onClose={() => trigger.current?.focus()} onKeyDown={(event) => {
         if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
           event.preventDefault();

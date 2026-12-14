@@ -10,6 +10,7 @@ export default function Home() {
       <SiteHeader />
       <main className="shell" id={sectionIds.content} tabIndex={-1}>
         <section className="intro" aria-labelledby="sidetittel">
+          <PhotoGallery hero />
           <div className="intro-content">
             <p className="draft">Forhåndsvisning</p>
             <h1 id="sidetittel">Informasjon for beboere</h1>
@@ -19,35 +20,44 @@ export default function Home() {
               <Link className="archive-entry-link" href="/arkiv/reglement/">Se borettslagets reglement</Link>
             </div>
           </div>
-          <PhotoGallery hero />
         </section>
-        <section className="resident-info" aria-labelledby="siste-beboerinfo">
-          <h2 id="siste-beboerinfo">Siste Beboerinfo</h2>
-          <Link className="archive-entry-link" href={`/arkiv/#${beboerinfoSectionId}`}>{latestBeboerinfo.title}</Link>
-          <p>Nye utgaver kommer jevnlig, normalt fire til fem ganger i året.</p>
+        <section className="latest-news" aria-labelledby="siste-beboerinfo">
+          <div>
+            <p className="latest-news-label">Siste utgave</p>
+            <h2 id="siste-beboerinfo">{latestBeboerinfo.title}</h2>
+            <p>Nye utgaver kommer jevnlig, normalt fire til fem ganger i året.</p>
+          </div>
+          <div className="latest-news-actions">
+            <a className="latest-news-action" href={`/slettabo/dokumenter/${latestBeboerinfo.filename.replaceAll(" ", "-")}`} download="BEBOERINFO-nr-104-september-2026.pdf">Last ned PDF</a>
+            <Link className="latest-news-archive-link" href={`/arkiv/#${beboerinfoSectionId}`}>Se arkivet <span aria-hidden="true">→</span></Link>
+          </div>
         </section>
         <section className="resident-info" id={sectionIds.practicalInfo} aria-labelledby="praktisk-tittel" tabIndex={-1}>
           <h2 id="praktisk-tittel">Praktisk for beboere</h2>
           <div className="practical-grid">
-            <div>
+            <article className="practical-card">
+              <span className="practical-icon" aria-hidden="true">❄</span>
               <h3>Brøyting og parkering</h3>
               <p>Borettslaget organiserer brøyting i boligfeltet. Bruk oppmerkede parkeringsplasser, og hold kjøreveier og snødeponier fri.</p>
-            </div>
-            <div>
+            </article>
+            <article className="practical-card">
+              <span className="practical-icon" aria-hidden="true">⌂</span>
               <h3>Slettaelva grendehus</h3>
               <p>Grendehuset i boligfeltet har lokaler til møter, feiringer og andre arrangementer.</p>
-              <a href="https://slettaelvagrendehus.no/utleie/">Se leievilkår hos grendehuset</a>
-            </div>
-            <div>
+              <a className="practical-action" href="https://slettaelvagrendehus.no/utleie/">Se leievilkår <span aria-hidden="true">↗</span></a>
+            </article>
+            <article className="practical-card">
+              <span className="practical-icon" aria-hidden="true">♻</span>
               <h3>Avfall og sortering</h3>
               <p>Hos Remiks kan du finne tømmedager for adressen din og se hvordan avfallet skal sorteres.</p>
-              <a href="https://remiks.no/privat/tommekalender/">Tømmekalender hos Remiks</a>
-            </div>
-            <div>
+              <a className="practical-action" href="https://remiks.no/privat/tommekalender/">Tømmekalender hos Remiks <span aria-hidden="true">↗</span></a>
+            </article>
+            <article className="practical-card">
+              <span className="practical-icon" aria-hidden="true">↗</span>
               <h3>Buss til og fra Slettaelva</h3>
               <p>Svipper har rutetabeller og reiseplanlegger for buss i Tromsø.</p>
-              <a href="https://svipper.no/meny/reise/">Planlegg reisen hos Svipper</a>
-            </div>
+              <a className="practical-action" href="https://svipper.no/meny/reise/">Planlegg reisen hos Svipper <span aria-hidden="true">↗</span></a>
+            </article>
           </div>
         </section>
         <div className="board">

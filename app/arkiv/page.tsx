@@ -1,8 +1,6 @@
-import { readFile } from "node:fs/promises";
-import { join } from "node:path";
 import type { Metadata } from "next";
 import Link from "next/link";
-import PdfPreview from "./pdf-preview";
+import archiveIndex from "../arkivlenker.json";
 import { beboerinfoSectionId, latestBeboerinfo } from "../beboerinfo";
 import SiteFooter from "../site-footer";
 import SiteHeader, { sectionIds } from "../site-header";
@@ -40,33 +38,11 @@ type ArchiveIndex = {
   entries: ArchiveEntry[];
 };
 
-async function readLocalArchiveIndex(): Promise<ArchiveIndex | null> {
-  // Kildelisten kan inneholde opplysninger som krever gjennomgang før publisering.
-  if (process.env.NODE_ENV !== "development") return null;
-
-  try {
-    const contents = await readFile(join(process.cwd(), "private", "arkivlenker.json"), "utf8");
-    return JSON.parse(contents) as ArchiveIndex;
-  } catch (error) {
-    if ((error as NodeJS.ErrnoException).code === "ENOENT") return null;
-    throw error;
-  }
-}
-
-export default async function ArchivePage() {
-  const index = await readLocalArchiveIndex();
-  let latestPdf: string | undefined;
-  if (process.env.NODE_ENV === "development") {
-    try {
-      const file = await readFile(join(process.cwd(), "private", latestBeboerinfo.filename));
-      latestPdf = file.toString("base64");
-    } catch (error) {
-      if ((error as NodeJS.ErrnoException).code !== "ENOENT") throw error;
-    }
-  }
-  const categories = index ? [...publicCategories, ...sourceCategories] : publicCategories;
-  const brokenCount = index?.entries.filter((entry) => entry.status === "broken").length;
-  const unknownCount = index?.entries.filter((entry) => entry.status === "unknown").length;
+export default function ArchivePage() {
+  const index = archiveIndex as ArchiveIndex;
+  const categories = [...publicCategories, ...sourceCategories];
+  const brokenCount = index.entries.filter((entry) => entry.status === "broken").length;
+  const unknownCount = index.entries.filter((entry) => entry.status === "unknown").length;
 
   return (
     <>
@@ -74,17 +50,11 @@ export default async function ArchivePage() {
       <main className="shell" id={sectionIds.content} tabIndex={-1}>
         <div className="archive-heading">
           <h1>Arkiv</h1>
-          {index ? (
-            <>
-              <p>Intern lenkeoversikt fra den gamle nettsiden.</p>
-              <p>
-                {index.entries.length} lenker, {brokenCount} virker ikke og {unknownCount} kunne ikke bekreftes.{" "}
-                Sist sjekket <time dateTime={index.checkedOn}>{index.checkedOn.split("-").reverse().join(".")}</time>.
-              </p>
-            </>
-          ) : (
-            <p>Her finner du reglementet. Flere arkivdokumenter kommer etter gjennomgang.</p>
-          )}
+          <p>Arkiv og lenker fra den gamle nettsiden.</p>
+          <p>
+            {index.entries.length} lenker, {brokenCount} virker ikke og {unknownCount} kunne ikke bekreftes.{" "}
+            Sist sjekket <time dateTime={index.checkedOn}>{index.checkedOn.split("-").reverse().join(".")}</time>.
+          </p>
           <nav className="archive-index" aria-label="Arkivkategorier">
             <ul>
               {categories.map(({ id, title }) => (
@@ -94,18 +64,17 @@ export default async function ArchivePage() {
           </nav>
         </div>
         {categories.map(({ id, title }) => {
-          const links = index?.entries.filter((entry) => entry.category === id) ?? [];
+          const links = index.entries.filter((entry) => entry.category === id);
           return (
             <section className="resident-info" key={id} id={id} aria-labelledby={`${id}-tittel`} tabIndex={-1}>
               <h2 id={`${id}-tittel`}>{title}</h2>
               {id === beboerinfoSectionId && (
                 <>
                   <p><strong>{latestBeboerinfo.title}</strong></p>
-                  {latestPdf ? (
-                    <PdfPreview base64={latestPdf} />
-                  ) : (
-                    <p>Utgaven legges ut etter gjennomgang.</p>
-                  )}
+                  <div className="pdf-actions">
+                    <a className="latest-news-action" href={`/slettabo/dokumenter/${latestBeboerinfo.filename.replaceAll(" ", "-")}`} target="_blank" rel="noreferrer">Åpne PDF i ny fane</a>
+                    <a className="latest-news-action" href={`/slettabo/dokumenter/${latestBeboerinfo.filename.replaceAll(" ", "-")}`} download="BEBOERINFO-nr-104-september-2026.pdf">Last ned PDF</a>
+                  </div>
                   <p>Nye utgaver kommer jevnlig, normalt fire til fem ganger i året.</p>
                 </>
               )}
