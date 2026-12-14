@@ -280,7 +280,6 @@ h2 {
 .board {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1px;
   margin-block: clamp(2rem, 4vw, 3rem);
   gap: 1rem;
   border: 0;
@@ -349,6 +348,7 @@ h2 {
 }
 
 .archive-links { margin: 0.75rem 0 0; padding-inline-start: 1.25rem; }
+.archive-subheading { margin-top: 1.25rem; font-size: 1.075rem; }
 .archive-preview-button {
   border: 0;
   padding-inline: 0;

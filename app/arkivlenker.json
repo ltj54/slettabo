@@ -1,5 +1,5 @@
 {
-  "checkedOn": "2026-12-13",
+  "checkedOn": "2026-12-14",
   "entries": [
     {
       "title": "Beboerinfoer på den gamle nettsiden",
@@ -3059,6 +3059,27 @@
       "category": "beboerinfo",
       "status": "broken",
       "note": "HTTP 404"
+    },
+    {
+      "title": "Innlegg fra forsiden – side 2",
+      "url": "https://slettabo.vefa.is/index.php/home/?query-57-page=2",
+      "category": "oversikter",
+      "status": "ok",
+      "note": ""
+    },
+    {
+      "title": "Innlegg fra forsiden – side 3",
+      "url": "https://slettabo.vefa.is/index.php/home/?query-57-page=3",
+      "category": "oversikter",
+      "status": "ok",
+      "note": ""
+    },
+    {
+      "title": "Innlegg fra forsiden – side 11",
+      "url": "https://slettabo.vefa.is/index.php/home/?query-57-page=11",
+      "category": "oversikter",
+      "status": "ok",
+      "note": ""
     },
     {
       "title": "/index.php/category/nyheter/",
