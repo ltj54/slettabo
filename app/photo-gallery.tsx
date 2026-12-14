@@ -52,12 +52,14 @@ export default function PhotoGallery({ hero = false }: { readonly hero?: boolean
           move(event.key === "ArrowLeft" ? -1 : 1);
         }
       }}>
-        <Image src={photos[current].src} alt={photos[current].alt} />
-        <p aria-live="polite">{current + 1} av {photos.length} · {photos[current].alt}</p>
-        <div className="photo-controls">
-          <button type="button" aria-label="Forrige bilde" onClick={() => move(-1)}>←</button>
-          <button type="button" onClick={() => dialog.current?.close()}>Lukk</button>
-          <button type="button" aria-label="Neste bilde" onClick={() => move(1)}>→</button>
+        <div className="photo-stage">
+          <Image src={photos[current].src} alt={photos[current].alt} sizes="94vw" />
+          <button className="photo-arrow photo-arrow-previous" type="button" aria-label="Forrige bilde" onClick={() => move(-1)}>←</button>
+          <button className="photo-arrow photo-arrow-next" type="button" aria-label="Neste bilde" onClick={() => move(1)}>→</button>
+        </div>
+        <div className="photo-caption">
+          <p aria-live="polite"><span>{current + 1} av {photos.length}</span>{photos[current].alt}</p>
+          <button className="photo-close" type="button" onClick={() => dialog.current?.close()}>Lukk</button>
         </div>
       </dialog>
     </>
