@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import SiteFooter from "../../site-footer";
 import SiteHeader, { sectionIds } from "../../site-header";
 
 export const metadata: Metadata = {
@@ -26,10 +26,7 @@ export default function RulesPage() {
           <a className="archive-entry-link" href={previousSite}>Les reglementet på den gamle nettsiden (HTML)</a>
         </section>
       </main>
-      <footer className="shell footer">
-        <Link href="/arkiv/">Tilbake til arkivet</Link>
-        <a href={`#${sectionIds.top}`}>Til toppen</a>
-      </footer>
+      <SiteFooter back="archive" />
     </>
   );
 }

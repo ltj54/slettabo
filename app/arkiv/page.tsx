@@ -2,6 +2,9 @@ import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import type { Metadata } from "next";
 import Link from "next/link";
+import PdfPreview from "./pdf-preview";
+import { beboerinfoSectionId, latestBeboerinfo } from "../beboerinfo";
+import SiteFooter from "../site-footer";
 import SiteHeader, { sectionIds } from "../site-header";
 
 export const metadata: Metadata = {
@@ -10,7 +13,7 @@ export const metadata: Metadata = {
 };
 
 const publicCategories = [
-  { id: "beboerinfo", title: "Beboerinfoer" },
+  { id: beboerinfoSectionId, title: "Beboerinfoer" },
   { id: "reglement", title: "Reglement" },
   { id: "vedtekter", title: "Vedtekter" },
   { id: "arsmeldinger", title: "Årsmeldinger" },
@@ -52,6 +55,15 @@ async function readLocalArchiveIndex(): Promise<ArchiveIndex | null> {
 
 export default async function ArchivePage() {
   const index = await readLocalArchiveIndex();
+  let latestPdf: string | undefined;
+  if (process.env.NODE_ENV === "development") {
+    try {
+      const file = await readFile(join(process.cwd(), "private", latestBeboerinfo.filename));
+      latestPdf = file.toString("base64");
+    } catch (error) {
+      if ((error as NodeJS.ErrnoException).code !== "ENOENT") throw error;
+    }
+  }
   const categories = index ? [...publicCategories, ...sourceCategories] : publicCategories;
   const brokenCount = index?.entries.filter((entry) => entry.status === "broken").length;
   const unknownCount = index?.entries.filter((entry) => entry.status === "unknown").length;
@@ -86,6 +98,17 @@ export default async function ArchivePage() {
           return (
             <section className="resident-info" key={id} id={id} aria-labelledby={`${id}-tittel`} tabIndex={-1}>
               <h2 id={`${id}-tittel`}>{title}</h2>
+              {id === beboerinfoSectionId && (
+                <>
+                  <p><strong>{latestBeboerinfo.title}</strong></p>
+                  {latestPdf ? (
+                    <PdfPreview base64={latestPdf} />
+                  ) : (
+                    <p>Utgaven legges ut etter gjennomgang.</p>
+                  )}
+                  <p>Nye utgaver kommer jevnlig, normalt fire til fem ganger i året.</p>
+                </>
+              )}
               {id === "reglement" && (
                 <Link className="archive-entry-link" href="/arkiv/reglement/">Se husordensreglementet</Link>
               )}
@@ -110,10 +133,7 @@ export default async function ArchivePage() {
           );
         })}
       </main>
-      <footer className="shell footer">
-        <Link href="/">Til forsiden</Link>
-        <a href={`#${sectionIds.top}`}>Til toppen</a>
-      </footer>
+      <SiteFooter back="home" />
     </>
   );
 }

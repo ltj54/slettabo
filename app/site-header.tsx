@@ -1,4 +1,7 @@
+import Image from "next/image";
 import Link from "next/link";
+import logo from "./logo-slettaelva-v2.webp";
+import StickyHeader from "./sticky-header";
 
 export const sectionIds = {
   top: "topp",
@@ -20,15 +23,17 @@ const navigation = [
 ] as const;
 
 export default function SiteHeader({ archiveCurrent }: { readonly archiveCurrent?: "page" | "location" }) {
+  const brand = <Image src={logo} alt="Slettaelva borettslag" loading="eager" />;
+
   return (
     <>
       <a className="skip" href={`#${sectionIds.content}`}>Hopp til innhold</a>
-      <header className="header" id={sectionIds.top} tabIndex={-1}>
+      <StickyHeader>
         <nav aria-label="Hovedmeny" className="shell navigation">
           {archiveCurrent ? (
-            <Link className="identity" href="/">Slettabo</Link>
+            <Link className="identity" href="/">{brand}</Link>
           ) : (
-            <a className="identity" href={`#${sectionIds.top}`}>Slettabo</a>
+            <a className="identity" href={`#${sectionIds.top}`}>{brand}</a>
           )}
           <ul>
             {navigation.map((item) => {
@@ -45,7 +50,7 @@ export default function SiteHeader({ archiveCurrent }: { readonly archiveCurrent
             })}
           </ul>
         </nav>
-      </header>
+      </StickyHeader>
     </>
   );
 }

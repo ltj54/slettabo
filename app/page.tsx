@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { beboerinfoSectionId, latestBeboerinfo } from "./beboerinfo";
+import SiteFooter from "./site-footer";
 import SiteHeader, { sectionIds } from "./site-header";
 
 export default function Home() {
@@ -17,6 +19,11 @@ export default function Home() {
             </div>
           </div>
           <div className="intro-placeholder">[Bilde kommer]</div>
+        </section>
+        <section className="resident-info" aria-labelledby="siste-beboerinfo">
+          <h2 id="siste-beboerinfo">Siste Beboerinfo</h2>
+          <Link className="archive-entry-link" href={`/arkiv/#${beboerinfoSectionId}`}>{latestBeboerinfo.title}</Link>
+          <p>Nye utgaver kommer jevnlig, normalt fire til fem ganger i året.</p>
         </section>
         <section className="resident-info" id={sectionIds.practicalInfo} aria-labelledby="praktisk-tittel" tabIndex={-1}>
           <h2 id="praktisk-tittel">Praktisk for beboere</h2>
@@ -79,10 +86,7 @@ export default function Home() {
           </div>
         </section>
       </main>
-      <footer className="shell footer">
-        <a href={`#${sectionIds.about}`}>Slettaelva borettslag</a>
-        <a href={`#${sectionIds.top}`}>Til toppen</a>
-      </footer>
+      <SiteFooter />
     </>
   );
 }

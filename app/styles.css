@@ -8,6 +8,8 @@
 
 :root {
   color-scheme: light;
+  --sticky-header-height: 0px;
+  scroll-padding-block-start: var(--sticky-header-height);
   --ink: #162337;
   --muted: #4a586a;
   --navy: #162b45;
@@ -40,7 +42,7 @@ a:hover { text-decoration-thickness: 2px; }
 
 .skip {
   position: fixed;
-  z-index: 1;
+  z-index: 3;
   top: 1rem;
   left: 1rem;
   padding: 0.6rem 1rem;
@@ -56,8 +58,13 @@ a:hover { text-decoration-thickness: 2px; }
   color: var(--paper);
 }
 
+.header[data-sticky] {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 2;
+}
+
 .header a:focus-visible { outline-color: var(--paper); }
-.header:focus-visible { outline-color: var(--paper); outline-offset: -4px; }
 
 .navigation, .navigation ul, .navigation a {
   display: flex;
@@ -97,10 +104,12 @@ a:hover { text-decoration-thickness: 2px; }
 }
 
 .identity {
-  font-size: 1.4rem;
-  font-weight: 750;
-  letter-spacing: -0.03em;
+  width: min(100%, 15.5rem);
+  padding: 0.2rem 0.45rem;
+  background: var(--paper);
 }
+
+.identity img { display: block; width: 100%; height: auto; }
 
 .intro {
   display: grid;
@@ -271,6 +280,17 @@ h2 {
 }
 
 .archive-links { margin: 0.75rem 0 0; padding-inline-start: 1.25rem; }
+.archive-preview-button {
+  border: 0;
+  padding-inline: 0;
+  background: transparent;
+  color: var(--accent);
+  font-family: inherit;
+  font-size: inherit;
+  text-align: start;
+  text-decoration: underline;
+  cursor: pointer;
+}
 .archive-links li { padding: 0.45rem 0; }
 .archive-link-status { display: block; color: var(--muted); font-size: 0.875rem; }
 
@@ -286,7 +306,7 @@ h2 {
 .footer {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
+  align-items: flex-start;
   justify-content: space-between;
   gap: 0 1rem;
   padding-block: 0.6rem 1.35rem;
@@ -295,6 +315,8 @@ h2 {
 }
 
 .footer a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+.footer p { margin: 0; color: var(--muted); }
+.footer-links { display: flex; flex-wrap: wrap; gap: 0 1rem; }
 
 @media (max-width: 42rem) {
   .intro, .board, .practical-grid, .about { grid-template-columns: minmax(0, 1fr); }
@@ -315,6 +337,6 @@ h2 {
 }
 
 @media (forced-colors: active) {
-  :focus-visible, .header a:focus-visible, .header:focus-visible { outline-color: Highlight; }
+  :focus-visible, .header a:focus-visible { outline-color: Highlight; }
   .intro-link { border: 1px solid LinkText; text-decoration: underline; }
 }
