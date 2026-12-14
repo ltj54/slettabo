@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import logo from "./logo-slettaelva-v2.webp";
+import logo from "./logo-slettaelva-liggende.jpeg";
 import StickyHeader from "./sticky-header";
 
 export const sectionIds = {

@@ -104,9 +104,7 @@ a:hover { text-decoration-thickness: 2px; }
 }
 
 .identity {
-  width: min(100%, 15.5rem);
-  padding: 0.2rem 0.45rem;
-  background: var(--paper);
+  width: min(100%, 16rem);
 }
 
 .identity img { display: block; width: 100%; height: auto; }
@@ -173,19 +171,25 @@ h2 {
 
 .not-found { padding-block: clamp(2rem, 6vw, 5rem); }
 
-.intro-placeholder {
+.intro-photo { width: min(100%, 27rem); justify-self: center; }
+
+.photo-gallery {
   display: grid;
-  place-items: center;
-  width: 100%;
-  min-height: 12rem;
-  aspect-ratio: 16 / 9;
-  padding: 1rem;
-  border: 1px solid var(--line);
-  background: var(--surface);
-  color: var(--muted);
-  font-size: 0.875rem;
-  text-align: center;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 11rem), 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
 }
+
+.photo-trigger { display: block; width: 100%; padding: 0; border: 0; background: transparent; cursor: zoom-in; }
+.photo-trigger img { display: block; width: 100%; height: auto; }
+.photo-gallery img { aspect-ratio: 4 / 3; object-fit: cover; }
+
+.photo-dialog { width: min(94vw, 68rem); max-height: 92dvh; padding: 0.85rem; border: 0; color: var(--ink); }
+.photo-dialog::backdrop { background: rgb(0 0 0 / 78%); }
+.photo-dialog img { display: block; width: 100%; height: auto; max-height: 70dvh; object-fit: contain; }
+.photo-dialog p { margin: 0.45rem 0; }
+.photo-controls { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; }
+.photo-controls button { min-width: 2.75rem; min-height: 2.75rem; padding-inline: 0.65rem; font: inherit; cursor: pointer; }
 
 .resident-info {
   padding-block: clamp(1.4rem, 3vw, 2.1rem);
@@ -315,12 +319,12 @@ h2 {
 }
 
 .footer a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+.footer-logo { width: min(100%, 8rem); height: auto; align-self: center; }
 .footer p { margin: 0; color: var(--muted); }
 .footer-links { display: flex; flex-wrap: wrap; gap: 0 1rem; }
 
 @media (max-width: 42rem) {
   .intro, .board, .practical-grid, .about { grid-template-columns: minmax(0, 1fr); }
-  .intro-placeholder { min-height: 6rem; aspect-ratio: auto; }
   .board section:target { box-shadow: inset 0.18rem 0 var(--accent); }
 }
 
@@ -340,3 +344,4 @@ h2 {
   :focus-visible, .header a:focus-visible { outline-color: Highlight; }
   .intro-link { border: 1px solid LinkText; text-decoration: underline; }
 }
+

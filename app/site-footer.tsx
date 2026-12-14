@@ -1,9 +1,12 @@
+import Image from "next/image";
 import Link from "next/link";
+import logo from "./logo-slettaelva-staaende.jpeg";
 import { sectionIds } from "./site-header";
 
 export default function SiteFooter({ back }: { readonly back?: "home" | "archive" }) {
   return (
     <footer className="shell footer">
+      <Image className="footer-logo" src={logo} alt="" />
       <div>
         {back ? (
           <Link href={`/#${sectionIds.about}`}>Slettaelva borettslag</Link>

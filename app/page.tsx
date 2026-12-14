@@ -1,4 +1,5 @@
 import Link from "next/link";
+import PhotoGallery from "./photo-gallery";
 import { beboerinfoSectionId, latestBeboerinfo } from "./beboerinfo";
 import SiteFooter from "./site-footer";
 import SiteHeader, { sectionIds } from "./site-header";
@@ -18,7 +19,7 @@ export default function Home() {
               <Link className="archive-entry-link" href="/arkiv/reglement/">Se borettslagets reglement</Link>
             </div>
           </div>
-          <div className="intro-placeholder">[Bilde kommer]</div>
+          <PhotoGallery hero />
         </section>
         <section className="resident-info" aria-labelledby="siste-beboerinfo">
           <h2 id="siste-beboerinfo">Siste Beboerinfo</h2>
@@ -73,7 +74,7 @@ export default function Home() {
         </section>
         <section className="resident-info" id={sectionIds.photos} aria-labelledby="bilder-tittel" tabIndex={-1}>
           <h2 id="bilder-tittel">Bilder</h2>
-          <p>Her kommer godkjente bilder av boligene og fellesområdene.</p>
+          <PhotoGallery />
         </section>
         <section className="resident-info about" id={sectionIds.about} aria-labelledby="om-tittel" tabIndex={-1}>
           <h2 id="om-tittel">Om Slettaelva borettslag</h2>
