@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import archiveIndex from "../arkivlenker.json";
 import { beboerinfoSectionId, latestBeboerinfo } from "../beboerinfo";
 import SiteFooter from "../site-footer";
@@ -38,8 +37,6 @@ type ArchiveIndex = {
   entries: ArchiveEntry[];
 };
 
-const beboerinfoIssuePattern = /beboerinfo\s+(?:nr\s*)?0*(\d{1,3})\b/i;
-
 export default function ArchivePage() {
   const index = archiveIndex as ArchiveIndex;
   const categories = [...publicCategories, ...sourceCategories];
@@ -68,17 +65,9 @@ export default function ArchivePage() {
         </div>
         {categories.map(({ id, title }) => {
           const links = index.entries.filter((entry) => entry.category === id);
-          const issueLinks = new Map<number, ArchiveEntry>();
-          if (id === beboerinfoSectionId) {
-            for (const entry of links) {
-              const match = beboerinfoIssuePattern.exec(entry.title.replaceAll("_", " "));
-              const issue = match ? Number(match[1]) : 0;
-              if (issue >= 1 && issue <= 100 && !issueLinks.has(issue)) issueLinks.set(issue, entry);
-            }
-          }
           const visibleLinks = id === beboerinfoSectionId
-            ? [...issueLinks.entries()].sort(([issueA], [issueB]) => issueB - issueA).map(([, entry]) => entry)
-            : links;
+            ? []
+            : links.filter((entry, position, allEntries) => allEntries.findIndex((candidate) => candidate.url === entry.url) === position);
           return (
             <section className="resident-info" key={id} id={id} aria-labelledby={`${id}-tittel`} tabIndex={-1}>
               <h2 id={`${id}-tittel`}>{title}</h2>
@@ -90,12 +79,9 @@ export default function ArchivePage() {
                     <a className="latest-news-action" href={`/slettabo/dokumenter/${latestBeboerinfo.filename.replaceAll(" ", "-")}`} download="BEBOERINFO-nr-104-september-2026.pdf">Last ned PDF</a>
                   </div>
                   <p>Nye utgaver kommer jevnlig, normalt fire til fem ganger i året.</p>
+                  <p>Eldre utgaver er bevart i arkivet, men vises ikke som en lang offentlig liste.</p>
                 </>
               )}
-              {id === "reglement" && (
-                <Link className="archive-entry-link" href="/arkiv/reglement/">Se husordensreglementet</Link>
-              )}
-              {id === beboerinfoSectionId && <h3 className="archive-subheading">Eldre utgaver fra nr. 100 til nr. 01</h3>}
               {visibleLinks.length > 0 && (
                 <ul className="archive-links">
                   {visibleLinks.map((entry, position) => {

@@ -1,6 +1,7 @@
 import { readFile, writeFile } from "node:fs/promises";
 
 const archive = JSON.parse(await readFile(new URL("../app/arkivlenker.json", import.meta.url), "utf8"));
+const notices = JSON.parse(await readFile(new URL("../app/styremeldinger.json", import.meta.url), "utf8"));
 async function readVisibleText(path) {
   const source = await readFile(new URL(path, import.meta.url), "utf8");
   return [...source.matchAll(/>([^<>]+)</g)].map((match) => match[1].trim()).filter(Boolean).join(" ");
@@ -27,6 +28,12 @@ const pages = [
     href: "/slettabo/#meldinger",
     category: "Nettsiden",
     text: "Innkallinger til generalforsamlinger og andre beskjeder fra styret.",
+  },
+  {
+    title: "Eldre innlegg",
+    href: "/slettabo/meldinger/eldre/",
+    category: "Meldinger fra styret",
+    text: "Eldre meldinger fra styret i Slettaelva borettslag.",
   },
   {
     title: "Kontakt styret",
@@ -80,23 +87,18 @@ const categoryLabels = {
 
 function visibleArchiveEntries() {
   return archive.entries.filter((entry) => {
-    if (entry.category !== "beboerinfo") return true;
-    const match = /beboerinfo\s+(?:nr\s*)?0*(\d{1,3})\b/i.exec(entry.title.replaceAll("_", " "));
-    const issue = match ? Number(match[1]) : 0;
-    return issue >= 1 && issue <= 100;
-  }).filter((entry, index, all) => {
-    if (entry.category !== "beboerinfo") return true;
-    const match = /beboerinfo\s+(?:nr\s*)?0*(\d{1,3})\b/i.exec(entry.title.replaceAll("_", " "));
-    const issue = match ? Number(match[1]) : 0;
-    return all.findIndex((candidate) => {
-      const candidateMatch = /beboerinfo\s+(?:nr\s*)?0*(\d{1,3})\b/i.exec(candidate.title.replaceAll("_", " "));
-      return candidate.category === "beboerinfo" && Number(candidateMatch?.[1] ?? 0) === issue;
-    }) === index;
+    return entry.category !== "beboerinfo";
   });
 }
 
 const documents = [
   ...pages,
+  ...notices.map((notice) => ({
+    title: notice.title,
+    href: "/slettabo/meldinger/" + notice.id + "/",
+    category: "Meldinger fra styret",
+    text: [notice.dateLabel, notice.excerpt, ...notice.details, notice.fullmakt].filter(Boolean).join(" "),
+  })),
   ...visibleArchiveEntries().map((entry) => {
     const category = categoryLabels[entry.category] ?? "Arkiv";
     const statusText = entry.status === "broken" ? `Lenken virker ikke: ${entry.note}` : "";

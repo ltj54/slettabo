@@ -1,6 +1,7 @@
 import Link from "next/link";
 import PhotoGallery from "./photo-gallery";
 import { beboerinfoSectionId, latestBeboerinfo } from "./beboerinfo";
+import boardNotices from "./styremeldinger.json";
 import SiteFooter from "./site-footer";
 import SiteHeader, { sectionIds } from "./site-header";
 
@@ -63,8 +64,17 @@ export default function Home() {
         <div className="board">
           <section id={sectionIds.notices} aria-labelledby="meldingstittel" tabIndex={-1}>
             <h2 id="meldingstittel">Meldinger fra styret</h2>
-            <p>Innkallinger til generalforsamlinger og andre beskjeder fra styret.</p>
-            <p className="section-status">Ingen meldinger lagt ut ennå</p>
+            <p className="notice-intro">Tidligere meldinger fra den gamle nettsiden. Datoer og frister kan være utløpt.</p>
+            <div className="notice-list">
+              {boardNotices.slice(0, 5).map((notice) => (
+                <article className="notice-card" id={notice.id} key={notice.id} tabIndex={-1}>
+                  <h3><Link href={`/meldinger/${notice.id}/`}>{notice.title}</Link></h3>
+                  <time dateTime={notice.date}>{notice.dateLabel}</time>
+                  <p>{notice.excerpt}</p>
+                </article>
+              ))}
+            </div>
+            <Link className="older-posts-link" href="/meldinger/eldre/">« Eldre innlegg</Link>
           </section>
           <section id={sectionIds.board} aria-labelledby="styretittel" tabIndex={-1}>
             <h2 id="styretittel">Kontakt styret</h2>
@@ -76,12 +86,12 @@ export default function Home() {
             </address>
             <p className="section-status">Felles e-postadresse legges ut når videresendingen er testet.</p>
           </section>
+          <section className="archive" id={sectionIds.archive} aria-labelledby="arkiv-tittel" tabIndex={-1}>
+            <h2 id="arkiv-tittel">Arkiv</h2>
+            <p id="nyhetsbrev" tabIndex={-1}>Beboerinfoer, reglement, vedtekter, årsmeldinger og annen informasjon.</p>
+            <Link className="archive-entry-link" href="/arkiv/">Gå til arkivet</Link>
+          </section>
         </div>
-        <section className="resident-info archive" id={sectionIds.archive} aria-labelledby="arkiv-tittel" tabIndex={-1}>
-          <h2 id="arkiv-tittel">Arkiv</h2>
-          <p id="nyhetsbrev" tabIndex={-1}>Beboerinfoer, reglement, vedtekter, årsmeldinger og annen informasjon.</p>
-          <Link className="archive-entry-link" href="/arkiv/">Gå til arkivet</Link>
-        </section>
         <section className="resident-info" id={sectionIds.photos} aria-labelledby="bilder-tittel" tabIndex={-1}>
           <h2 id="bilder-tittel">Bilder</h2>
           <PhotoGallery />

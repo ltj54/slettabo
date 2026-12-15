@@ -8,6 +8,29 @@ import rowHouse from "./rekkehus.webp";
 import auroraNeighborhood from "./nordlys-boligfelt.webp";
 import houseWithLights from "./bolig-med-lys.webp";
 import visitPhoto from "./hus-med-besok.webp";
+import moonOverTromso from "./tromso-mane.png";
+import redRowHouses from "./rekkehus-rodt.jpg";
+import oldAuroraNeighborhood from "./old-photos/01-nordlys-boligfelt.jpg";
+import oldAuroraHouse from "./old-photos/02-nordlys-hus.jpg";
+import oldAurora from "./old-photos/03-nordlys-over-slettaelva.jpg";
+import oldMountainFog from "./old-photos/04-tinden-i-take.jpg";
+import oldWhaleOne from "./old-photos/05-spekkhogger.jpg";
+import oldWhaleTwo from "./old-photos/06-spekkhogger-i-havet.jpg";
+import oldWhaleThree from "./old-photos/07-hval-i-havet.jpg";
+import oldBridge from "./old-photos/08-broa-i-junisol.jpg";
+import oldMountain from "./old-photos/09-tromsdalstinden.jpg";
+import oldSunlight from "./old-photos/10-lys-over-grindoya.jpg";
+import oldMountainMoon from "./old-photos/11-tromsdalstinden-med-mane.jpg";
+import oldLightning from "./old-photos/12-lynnedslag.jpg";
+import oldAerial from "./old-photos/13-flyfoto-boligfeltet.jpg";
+import oldFebruaryMoon from "./old-photos/14-februarmane.jpg";
+import oldSouthernSky from "./old-photos/15-sorhimmelen.jpg";
+import oldGreenHouse from "./old-photos/16-gront-hus.jpg";
+import oldHousesInSun from "./old-photos/17-boliger-i-vintersol.jpg";
+import oldRowHousesInSnow from "./old-photos/18-rekkehus-i-vinterlandskap.jpg";
+import oldNewYearsEve from "./old-photos/19-nyttarsaften.jpg";
+import oldMoose from "./old-photos/20-elg-pa-besok.jpg";
+import oldYellowRowHouse from "./old-photos/21-gult-rekkehus.jpg";
 
 const photos = [
   { src: winterPhoto, alt: "Nordlys over snødekte boliger på Slettaelva" },
@@ -16,6 +39,29 @@ const photos = [
   { src: auroraNeighborhood, alt: "Grønt nordlys over boligfeltet" },
   { src: houseWithLights, alt: "Blå bolig med lysslynge langs taket" },
   { src: visitPhoto, alt: "Besøkende med hunder ved et blått hus i borettslaget" },
+  { src: moonOverTromso, alt: "Måne over Tromsø sett fra Slettaelva" },
+  { src: redRowHouses, alt: "Røde rekkehus i borettslaget" },
+  { src: oldAuroraNeighborhood, alt: "Nordlys over boligfeltet" },
+  { src: oldAuroraHouse, alt: "Nordlys over et hus i boligområdet" },
+  { src: oldAurora, alt: "Nordlys over Slettaelva" },
+  { src: oldMountainFog, alt: "Tinden i tåke" },
+  { src: oldWhaleOne, alt: "Spekkhogger i havet" },
+  { src: oldWhaleTwo, alt: "Spekkhogger i havet" },
+  { src: oldWhaleThree, alt: "Hval i havet" },
+  { src: oldBridge, alt: "Brua i junisol" },
+  { src: oldMountain, alt: "Tromsdalstinden" },
+  { src: oldSunlight, alt: "Lys over Grindøya" },
+  { src: oldMountainMoon, alt: "Tromsdalstinden med måne" },
+  { src: oldLightning, alt: "Lynnedslag over Tromsøområdet" },
+  { src: oldAerial, alt: "Flyfoto av boligfeltet" },
+  { src: oldFebruaryMoon, alt: "Februarmåne over Tromsø" },
+  { src: oldSouthernSky, alt: "Sørhimmelen over Sandnessundet" },
+  { src: oldGreenHouse, alt: "Grønt hus i borettslaget" },
+  { src: oldHousesInSun, alt: "Boliger i vintersol" },
+  { src: oldRowHousesInSnow, alt: "Rekkehus i vinterlandskap" },
+  { src: oldNewYearsEve, alt: "Nyttårsaften i boligfeltet" },
+  { src: oldMoose, alt: "Elg på besøk i borettslaget" },
+  { src: oldYellowRowHouse, alt: "Gult rekkehus i borettslaget" },
 ];
 
 export default function PhotoGallery({ hero = false }: { readonly hero?: boolean }) {
@@ -31,12 +77,12 @@ export default function PhotoGallery({ hero = false }: { readonly hero?: boolean
     <>
       {hero ? (
         <div className="intro-photo" aria-hidden="true">
-          <Image src={photos[0].src} alt="" fill priority sizes="100vw" />
+          <Image src={photos[0].src} alt="" fill preload sizes="100vw" />
         </div>
       ) : (
       <div className="photo-gallery">
         {photos.slice(1).map(({ src, alt }, index) => (
-          <button className="photo-trigger" key={alt} type="button" onClick={(event) => {
+          <button className="photo-trigger" key={src.src} type="button" onClick={(event) => {
             trigger.current = event.currentTarget;
             setCurrent(index + 1);
             dialog.current?.showModal();
