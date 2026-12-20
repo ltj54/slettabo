@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import logo from "./logo-slettaelva-liggende.jpeg";
+import logo from "./logo-slettaelva-nordlys.jpg";
 import SiteSearch from "./site-search";
 import StickyHeader from "./sticky-header";
 

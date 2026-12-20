@@ -127,7 +127,7 @@ a:hover { text-decoration-thickness: 2px; }
 .search-result-count { font-size: 0.9rem; font-weight: 650; }
 
 .identity {
-  width: min(100%, 16rem);
+  width: min(100%, 7rem);
 }
 
 .identity img { display: block; width: 100%; height: auto; }

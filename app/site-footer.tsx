@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import logo from "./logo-slettaelva-staaende.jpeg";
+import logo from "./logo-slettaelva-nordlys.jpg";
 import { sectionIds } from "./site-header";
 
 export default function SiteFooter({ back }: { readonly back?: "home" | "archive" }) {
