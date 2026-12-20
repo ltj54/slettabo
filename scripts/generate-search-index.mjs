@@ -25,7 +25,7 @@ const pages = [
   },
   {
     title: "Meldinger fra styret",
-    href: "/slettabo/#meldinger",
+    href: "/slettabo/meldinger/",
     category: "Nettsiden",
     text: "Innkallinger til generalforsamlinger og andre beskjeder fra styret.",
   },
@@ -43,13 +43,13 @@ const pages = [
   },
   {
     title: "Om Slettaelva borettslag",
-    href: "/slettabo/#om-borettslaget",
+    href: "/slettabo/om-borettslaget/",
     category: "Nettsiden",
     text: "Stiftet 16. juli 1987. 75 boliger i Kantarellvegen og Tirilbakken på Kvaløysletta. Tromsø, Sandnessundet, Tromsøya, Bonord, Boligbyggelaget Nord, organisasjonsnummer 944 528 393.",
   },
   {
     title: "Bilder fra borettslaget",
-    href: "/slettabo/#bilder",
+    href: "/slettabo/bilder/",
     category: "Nettsiden",
     text: "Bilder av boligene og fellesområdene. Nordlys, vinter, rekkehus, boliger og besøkende.",
   },

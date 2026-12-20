@@ -8,7 +8,7 @@ import SiteHeader, { sectionIds } from "./site-header";
 export default function Home() {
   return (
     <>
-      <SiteHeader />
+      <SiteHeader home />
       <main className="shell" id={sectionIds.content} tabIndex={-1}>
         <section className="intro" aria-labelledby="sidetittel">
           <PhotoGallery hero />
@@ -26,7 +26,6 @@ export default function Home() {
           <div>
             <p className="latest-news-label">Siste utgave</p>
             <h2 id="siste-beboerinfo">{latestBeboerinfo.title}</h2>
-            <p>Nye utgaver kommer jevnlig, normalt fire til fem ganger i året.</p>
           </div>
           <div className="latest-news-actions">
             <a className="latest-news-action" href={`/slettabo/dokumenter/${latestBeboerinfo.filename.replaceAll(" ", "-")}`} download="BEBOERINFO-nr-104-september-2026.pdf">Last ned PDF</a>
@@ -62,11 +61,11 @@ export default function Home() {
           </div>
         </section>
         <div className="board">
-          <section id={sectionIds.notices} aria-labelledby="meldingstittel" tabIndex={-1}>
+          <section className="home-notices" id={sectionIds.notices} aria-labelledby="meldingstittel" tabIndex={-1}>
             <h2 id="meldingstittel">Meldinger fra styret</h2>
             <p className="notice-intro">Tidligere meldinger fra den gamle nettsiden. Datoer og frister kan være utløpt.</p>
             <div className="notice-list">
-              {boardNotices.slice(0, 5).map((notice) => (
+              {boardNotices.slice(0, 3).map((notice) => (
                 <article className="notice-card" id={notice.id} key={notice.id} tabIndex={-1}>
                   <h3><Link href={`/meldinger/${notice.id}/`}>{notice.title}</Link></h3>
                   <time dateTime={notice.date}>{notice.dateLabel}</time>
@@ -74,7 +73,7 @@ export default function Home() {
                 </article>
               ))}
             </div>
-            <Link className="older-posts-link" href="/meldinger/eldre/">« Eldre innlegg</Link>
+            <Link className="older-posts-link" href="/meldinger/">Se alle meldinger</Link>
           </section>
           <section id={sectionIds.board} aria-labelledby="styretittel" tabIndex={-1}>
             <h2 id="styretittel">Kontakt styret</h2>
@@ -94,16 +93,14 @@ export default function Home() {
         </div>
         <section className="resident-info" id={sectionIds.photos} aria-labelledby="bilder-tittel" tabIndex={-1}>
           <h2 id="bilder-tittel">Bilder</h2>
-          <PhotoGallery />
+          <PhotoGallery preview />
+          <p className="gallery-link"><Link href="/bilder/">Se alle bildene fra Slettaelva</Link></p>
         </section>
         <section className="resident-info about" id={sectionIds.about} aria-labelledby="om-tittel" tabIndex={-1}>
           <h2 id="om-tittel">Om Slettaelva borettslag</h2>
           <div>
-            <p>Borettslaget ble stiftet 16. juli 1987 og ligger på Kvaløysletta, rundt 12 kilometer fra Tromsø sentrum. De 75 boligene i Kantarellvegen og Tirilbakken var klare for innflytting i 1988.</p>
-            <p>Boligene fordeler seg på 7 toromsleiligheter på rundt 60 m², 13 treromsleiligheter på rundt 90 m² og 55 fireroms rekkehus på omtrent 110–130 m².</p>
-            <p>Fra boligfeltet er det utsikt over Sandnessundet mot Tromsøya. Feltet har lekeplass og felles uteområder, med kort vei til skole, barnehager og lysløype.</p>
-            <p>Organisasjonsnummeret er <a href="https://virksomhet.brreg.no/nb/oppslag/enheter/944528393">944 528 393 (Brønnøysundregistrene)</a>. Forretningsfører er <a href="https://www.bonord.no/">Boligbyggelaget Nord (Bonord)</a>.</p>
-            <p>Du kan også finne informasjon fra borettslaget i gruppen <a href="https://www.facebook.com/groups/slettaelvaborettslag/">Slettaelva borettslag på Facebook</a>.</p>
+            <p>Slettaelva borettslag har 75 boliger på Kvaløysletta med utsikt over Sandnessundet mot Tromsøya.</p>
+            <p><Link href="/om-borettslaget/">Les mer om borettslaget</Link></p>
           </div>
         </section>
       </main>

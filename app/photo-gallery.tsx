@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import Image, { type StaticImageData } from "next/image";
 import { useRef, useState } from "react";
 import winterPhoto from "./nordlys-vinter.webp";
 import auroraHouse from "./nordlys-over-bolig.webp";
@@ -118,34 +118,45 @@ const photos = [
   { src: oldYellowRowHouse, alt: "Gult rekkehus i borettslaget" },
 ];
 
-export default function PhotoGallery({ hero = false }: { readonly hero?: boolean }) {
+type Photo = { readonly src: StaticImageData; readonly alt: string };
+
+type PhotoGalleryProps = {
+  readonly hero?: boolean;
+  readonly preview?: boolean;
+  readonly draftPhotos?: readonly Photo[];
+};
+
+export default function PhotoGallery({ hero = false, preview = false, draftPhotos = [] }: PhotoGalleryProps) {
   const dialog = useRef<HTMLDialogElement>(null);
   const trigger = useRef<HTMLButtonElement>(null);
   const [current, setCurrent] = useState(0);
+  const galleryPhotos = preview ? photos.slice(1, 4) : [...photos, ...draftPhotos];
+
+  if (hero) {
+    return (
+      <div className="intro-photo" aria-hidden="true">
+        <Image src={photos[0].src} alt="" fill preload sizes="100vw" />
+      </div>
+    );
+  }
 
   function move(offset: number) {
-    setCurrent((index) => (index + offset + photos.length) % photos.length);
+    setCurrent((index) => (index + offset + galleryPhotos.length) % galleryPhotos.length);
   }
 
   return (
     <>
-      {hero ? (
-        <div className="intro-photo" aria-hidden="true">
-          <Image src={photos[0].src} alt="" fill preload sizes="100vw" />
-        </div>
-      ) : (
-      <div className="photo-gallery">
-        {photos.slice(1).map(({ src, alt }, index) => (
-          <button className="photo-trigger" key={src.src} type="button" onClick={(event) => {
+      <div className={preview ? "photo-gallery photo-gallery-preview" : "photo-gallery"}>
+        {galleryPhotos.map(({ src, alt }, index) => (
+          <button className="photo-trigger" key={src.src.startsWith("data:") ? alt : src.src} type="button" onClick={(event) => {
             trigger.current = event.currentTarget;
-            setCurrent(index + 1);
+            setCurrent(index);
             dialog.current?.showModal();
           }}>
             <Image src={src} alt={`Vis i stort format: ${alt}`} loading="lazy" />
           </button>
         ))}
       </div>
-      )}
       <dialog className="photo-dialog" ref={dialog} aria-label="Bildevisning" onClose={() => trigger.current?.focus()} onKeyDown={(event) => {
         if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
           event.preventDefault();
@@ -153,11 +164,11 @@ export default function PhotoGallery({ hero = false }: { readonly hero?: boolean
         }
       }}>
         <div className="photo-stage">
-          <Image src={photos[current].src} alt={photos[current].alt} sizes="94vw" />
+          <Image src={galleryPhotos[current].src} alt={galleryPhotos[current].alt} sizes="94vw" />
           <button className="photo-arrow photo-arrow-previous" type="button" aria-label="Forrige bilde" onClick={() => move(-1)}>←</button>
           <button className="photo-arrow photo-arrow-next" type="button" aria-label="Neste bilde" onClick={() => move(1)}>→</button>
           <div className="photo-caption">
-            <p aria-live="polite"><span>{current + 1} av {photos.length}</span>{" "}{photos[current].alt}</p>
+            <p aria-live="polite"><span>{current + 1} av {galleryPhotos.length}</span>{" "}{galleryPhotos[current].alt}</p>
             <button className="photo-close" type="button" onClick={() => dialog.current?.close()}>Lukk</button>
           </div>
         </div>

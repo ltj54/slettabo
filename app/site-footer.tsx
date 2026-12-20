@@ -8,11 +8,7 @@ export default function SiteFooter({ back }: { readonly back?: "home" | "archive
     <footer className="shell footer">
       <Image className="footer-logo" src={logo} alt="" />
       <div>
-        {back ? (
-          <Link href={`/#${sectionIds.about}`}>Slettaelva borettslag</Link>
-        ) : (
-          <a href={`#${sectionIds.about}`}>Slettaelva borettslag</a>
-        )}
+        <Link href="/om-borettslaget/">Om Slettaelva borettslag</Link>
         <p>Org.nr. 944 528 393</p>
         <p>Postboks 6156 Stakkevollan, 9291 Tromsø</p>
       </div>

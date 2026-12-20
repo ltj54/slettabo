@@ -215,6 +215,9 @@ h2 {
 .photo-trigger img { display: block; width: 100%; height: auto; }
 .photo-gallery .photo-trigger { aspect-ratio: 4 / 3; background: #0b1724; }
 .photo-gallery img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.photo-gallery-preview { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.gallery-link { margin: 1rem 0 0; }
+.gallery-link a { display: inline-block; min-height: 2.75rem; padding-block: 0.5rem; font-weight: 700; }
 
 .photo-dialog { width: min(96vw, 76rem); max-height: 94dvh; padding: 0; overflow: hidden; border: 0; border-radius: 0.4rem; color: var(--ink); box-shadow: 0 1rem 4rem rgb(0 0 0 / 35%); }
 .photo-dialog::backdrop { background: rgb(0 0 0 / 78%); }
@@ -329,10 +332,11 @@ h2 {
 .notice-intro { max-width: 60ch; color: var(--muted); }
 .notice-list { margin-top: 0.75rem; }
 .notice-card { padding-block: 1rem; border-bottom: 1px solid var(--line); }
-.notice-card h3 { color: var(--accent); font-size: clamp(1.1rem, 1.8vw, 1.3rem); }
-.notice-card h3 a { color: inherit; }
+.notice-card :is(h2, h3) { color: var(--accent); font-size: clamp(1.1rem, 1.8vw, 1.3rem); }
+.notice-card :is(h2, h3) a { color: inherit; }
 .notice-card time { display: block; margin-top: 0.35rem; color: var(--muted); font-size: 0.9rem; }
 .notice-card p { max-width: 68ch; margin: 0.75rem 0 0; color: var(--ink); }
+.home-notices .notice-card p { display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 2; }
 .notice-proxy { max-width: 68ch; margin-top: 1rem; padding: 1rem 1.25rem; border-left: 4px solid var(--accent); background: #f1f5f8; }
 .notice-proxy h2, .notice-proxy h4 { margin: 0; font-size: 1rem; }
 .notice-proxy p { white-space: pre-line; }

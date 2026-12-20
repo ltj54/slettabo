@@ -31,7 +31,7 @@ export default async function NoticePage({ params }: NoticePageProps) {
     <>
       <SiteHeader />
       <main className="shell notice-page" id="innhold" tabIndex={-1}>
-        <p><Link href="/#meldinger">← Tilbake til meldinger fra styret</Link></p>
+        <p><Link href="/meldinger/">← Tilbake til meldinger fra styret</Link></p>
         <article className="notice-article">
           <p className="notice-intro">Tidligere melding fra den gamle nettsiden. Datoer og frister kan være utløpt.</p>
           <h1>{notice.title}</h1>
@@ -47,7 +47,7 @@ export default async function NoticePage({ params }: NoticePageProps) {
             </div>
           )}
         </article>
-        <p className="notice-back-link"><Link href="/#meldinger">Tilbake til meldinger fra styret</Link></p>
+        <p className="notice-back-link"><Link href="/meldinger/">Tilbake til meldinger fra styret</Link></p>
       </main>
       <SiteFooter back="home" />
     </>
