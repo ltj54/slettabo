@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { parkingRules, wasteRules } from "../../resident-rules";
 import SiteFooter from "../../site-footer";
 import SiteHeader, { sectionIds } from "../../site-header";
 
@@ -38,8 +39,7 @@ export default function RulesPage() {
           </section>
           <section className="resident-info" aria-labelledby="avfall">
             <h2 id="avfall">Søppel og avfall</h2>
-            <p>Alt avfall skal legges i dunk. Andelseieren har ansvar for å ta vare på og rengjøre dunkene sine. De skal plasseres slik at de er til minst mulig sjenanse, i tråd med kommunale bestemmelser.</p>
-            <p>Området som naturlig hører til boligen, skal holdes fritt for søppel og skrot og rent nok til å unngå skadedyr. Det er forbudt å forurense fellesarealene.</p>
+            {wasteRules.map((rule) => <p key={rule}>{rule}</p>)}
           </section>
           <section className="resident-info" aria-labelledby="snorydding">
             <h2 id="snorydding">Snørydding</h2>
@@ -52,8 +52,7 @@ export default function RulesPage() {
           </section>
           <section className="resident-info" aria-labelledby="parkering">
             <h2 id="parkering">Parkering</h2>
-            <p>Hver andelseier har krav på én parkeringsplass i egen carport. Gjesteplasser skal brukes til gjesteparkering og ikke til permanent parkering. Parkering på et område som naturlig hører til boligen, kan i særskilte tilfeller tillates etter søknad dersom den ikke hindrer brøyting eller ferdsel.</p>
-            <p>Permanent parkering utover én bil i carport krever skriftlig godkjenning fra styret. Utenfor egen carport er det ikke tillatt å oppbevare uregistrerte kjøretøy, campingvogner, tilhengere, båter eller lignende. Ved brudd kan styret bestille borttauing for andelseierens regning.</p>
+            {parkingRules.map((rule) => <p key={rule}>{rule}</p>)}
           </section>
           <section className="resident-info" aria-labelledby="egenkontroll">
             <h2 id="egenkontroll">Egenkontroll</h2>

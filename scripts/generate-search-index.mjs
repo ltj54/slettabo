@@ -21,7 +21,7 @@ const pages = [
     title: "Praktisk for beboere",
     href: "/slettabo/#praktisk",
     category: "Nettsiden",
-    text: "Brøyting og parkering. Borettslaget organiserer brøyting. Bruk oppmerkede parkeringsplasser, hold kjøreveier og snødeponier fri. Slettaelva grendehus, lokaler for møter og arrangementer, leievilkår. Avfall og sortering, Remiks, tømmekalender. Buss, Svipper, rutetabeller og reiseplanlegger i Tromsø.",
+    text: "Brøyting. Parkeringsregler, carport og gjesteparkering. Slettaelva grendehus, andel, årsavgift og leievilkår. Avfall, søppeldunker, sortering og Remiks sin tømmekalender. Buss og reiseplanlegging hos Svipper.",
   },
   {
     title: "Meldinger fra styret",
@@ -57,7 +57,7 @@ const pages = [
     title: "Arkiv",
     href: "/slettabo/arkiv/",
     category: "Nettsiden",
-    text: `Arkivoversikten er en arbeidskladd. Lenker og oppføringer skal kontrolleres, rettes og ryddes. Beboerinfoer, reglement, vedtekter, årsmeldinger, annen informasjon, sider, innlegg og bilder fra den gamle nettsiden. ${archiveText}`,
+    text: `Beboerinfo, generalforsamlinger, reglement, vedtekter og årsdokumenter. ${archiveText}`,
   },
   {
     title: "Reglement for Slettaelva borettslag",
@@ -79,17 +79,7 @@ const categoryLabels = {
   vedtekter: "Vedtekter",
   arsmeldinger: "Årsmeldinger",
   annet: "Annen informasjon",
-  sider: "Sider fra den gamle nettsiden",
-  innlegg: "Innlegg fra den gamle nettsiden",
-  bilder: "Bilder fra den gamle nettsiden",
-  oversikter: "Andre oversiktssider",
 };
-
-function visibleArchiveEntries() {
-  return archive.entries.filter((entry) => {
-    return entry.category !== "beboerinfo";
-  });
-}
 
 const documents = [
   ...pages,
@@ -99,16 +89,13 @@ const documents = [
     category: "Meldinger fra styret",
     text: [notice.dateLabel, notice.excerpt, ...notice.details, notice.fullmakt].filter(Boolean).join(" "),
   })),
-  ...visibleArchiveEntries().map((entry) => {
+  ...archive.entries.filter((entry) => !pages.some((page) => page.href === entry.url)).map((entry) => {
     const category = categoryLabels[entry.category] ?? "Arkiv";
-    const statusText = entry.status === "broken" ? `Lenken virker ikke: ${entry.note}` : "";
     return {
       title: entry.title,
       href: entry.url,
       category,
-      text: [entry.title, category, statusText, entry.note].filter(Boolean).join(". "),
-      status: entry.status,
-      note: entry.note,
+      text: `${entry.title}. ${category}`,
     };
   }),
 ];

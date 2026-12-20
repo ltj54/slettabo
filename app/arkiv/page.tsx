@@ -3,105 +3,124 @@ import archiveIndex from "../arkivlenker.json";
 import { beboerinfoSectionId, latestBeboerinfo } from "../beboerinfo";
 import SiteFooter from "../site-footer";
 import SiteHeader, { sectionIds } from "../site-header";
+import boardNotices from "../styremeldinger.json";
 
 export const metadata: Metadata = {
   title: "Arkiv – Slettabo",
-  description: "Beboerinfoer, reglement, vedtekter og årsmeldinger for Slettaelva borettslag.",
+  description: "Beboerinfo, generalforsamlinger, reglement og vedtekter for Slettaelva borettslag.",
 };
 
-const publicCategories = [
-  { id: beboerinfoSectionId, title: "Beboerinfoer" },
+type ArchiveLink = { readonly title: string; readonly url: string };
+type ArchiveEntry = ArchiveLink & { readonly category: string; readonly year?: number };
+
+const entries: readonly ArchiveEntry[] = archiveIndex.entries;
+const meetingArchiveSectionId = "arsmeldinger";
+const generalMeetingTitle = /generalforsamling|valgkomite|årsberetning|årsmelding|sakspapirer|^valg 20/i;
+const yearInTitle = /\b(20\d{2})\b/;
+const latestIssue: ArchiveLink = {
+  title: latestBeboerinfo.title,
+  url: `/slettabo/dokumenter/${latestBeboerinfo.filename.replaceAll(" ", "-")}`,
+};
+
+function groupByYear(items: readonly (ArchiveLink & { readonly year: number })[]) {
+  const groups = new Map<number, ArchiveLink[]>();
+  for (const item of items) {
+    const group = groups.get(item.year) ?? [];
+    group.push(item);
+    groups.set(item.year, group);
+  }
+  return [...groups].sort(([first], [second]) => second - first);
+}
+
+const newsletters = groupByYear([
+  { ...latestIssue, year: 2026 },
+  ...entries.flatMap((entry) => entry.category === beboerinfoSectionId && entry.year
+    ? [{ ...entry, year: entry.year }]
+    : []),
+]);
+
+const meetingArchive = groupByYear([
+  ...entries.flatMap((entry) => entry.category === meetingArchiveSectionId && entry.year
+    ? [{ ...entry, year: entry.year }]
+    : []),
+  ...boardNotices.filter((notice) => generalMeetingTitle.test(notice.title)).map((notice) => ({
+    title: notice.title,
+    url: `/slettabo/meldinger/${notice.id}/`,
+    year: Number(yearInTitle.exec(notice.title)?.[1] ?? notice.date.slice(0, 4)),
+  })),
+]);
+
+const otherCategories = [
   { id: "reglement", title: "Reglement" },
   { id: "vedtekter", title: "Vedtekter" },
-  { id: "arsmeldinger", title: "Årsmeldinger" },
   { id: "annet", title: "Annen informasjon" },
 ];
 
-const sourceCategories = [
-  { id: "sider", title: "Sider fra den gamle nettsiden" },
-  { id: "innlegg", title: "Innlegg fra den gamle nettsiden" },
-  { id: "bilder", title: "Bilder fra den gamle nettsiden" },
-  { id: "oversikter", title: "Andre oversiktssider" },
-];
+function ArchiveLinks({ links }: { readonly links: readonly ArchiveLink[] }) {
+  return (
+    <ul className="archive-links">
+      {links.map((link) => {
+        const pdf = link.url.endsWith(".pdf");
+        return (
+          <li key={link.url}>
+            <a href={link.url} target={pdf ? "_blank" : undefined} rel={pdf ? "noreferrer" : undefined}>
+              {link.title}
+            </a>
+          </li>
+        );
+      })}
+    </ul>
+  );
+}
 
-type ArchiveEntry = {
-  title: string;
-  url: string;
-  category: string;
-  status: "ok" | "broken" | "unknown";
-  note: string;
-};
-
-type ArchiveIndex = {
-  checkedOn: string;
-  entries: ArchiveEntry[];
-};
+function YearGroups({ groups }: { readonly groups: ReturnType<typeof groupByYear> }) {
+  return (
+    <div className="archive-year-groups">
+      {groups.map(([year, links], index) => (
+        <details className="archive-year" key={year} open={index === 0}>
+          <summary>{year} <span>({links.length})</span></summary>
+          <ArchiveLinks links={links} />
+        </details>
+      ))}
+    </div>
+  );
+}
 
 export default function ArchivePage() {
-  const index = archiveIndex as ArchiveIndex;
-  const categories = [...publicCategories, ...sourceCategories];
-  const brokenCount = index.entries.filter((entry) => entry.status === "broken").length;
-  const unknownCount = index.entries.filter((entry) => entry.status === "unknown").length;
-
   return (
     <>
       <SiteHeader archiveCurrent="page" />
       <main className="shell" id={sectionIds.content} tabIndex={-1}>
         <div className="archive-heading">
           <h1>Arkiv</h1>
-          <p>Arkiv og lenker fra den gamle nettsiden.</p>
-          <p className="archive-draft-note"><strong>Arbeidskladd:</strong> Arkivoversikten er ikke ferdig. Mange lenker og oppføringer skal kontrolleres, rettes og ryddes før innholdet er klart.</p>
-          <p>
-            {index.entries.length} lenker, {brokenCount} virker ikke og {unknownCount} kunne ikke bekreftes.{" "}
-            Sist sjekket <time dateTime={index.checkedOn}>{index.checkedOn.split("-").reverse().join(".")}</time>.
-          </p>
+          <p>Finn Beboerinfo, dokumenter fra generalforsamlinger, reglement og vedtekter.</p>
           <nav className="archive-index" aria-label="Arkivkategorier">
             <ul>
-              {categories.map(({ id, title }) => (
+              <li><a href={`#${beboerinfoSectionId}`}>Beboerinfo</a></li>
+              <li><a href={`#${meetingArchiveSectionId}`}>Generalforsamlinger og årsdokumenter</a></li>
+              {otherCategories.map(({ id, title }) => (
                 <li key={id}><a href={`#${id}`}>{title}</a></li>
               ))}
             </ul>
           </nav>
         </div>
-        {categories.map(({ id, title }) => {
-          const links = index.entries.filter((entry) => entry.category === id);
-          const visibleLinks = id === beboerinfoSectionId
-            ? []
-            : links.filter((entry, position, allEntries) => allEntries.findIndex((candidate) => candidate.url === entry.url) === position);
-          return (
-            <section className="resident-info" key={id} id={id} aria-labelledby={`${id}-tittel`} tabIndex={-1}>
-              <h2 id={`${id}-tittel`}>{title}</h2>
-              {id === beboerinfoSectionId && (
-                <>
-                  <p><strong>{latestBeboerinfo.title}</strong></p>
-                  <div className="pdf-actions">
-                    <a className="latest-news-action" href={`/slettabo/dokumenter/${latestBeboerinfo.filename.replaceAll(" ", "-")}`} target="_blank" rel="noreferrer">Åpne PDF i ny fane</a>
-                    <a className="latest-news-action" href={`/slettabo/dokumenter/${latestBeboerinfo.filename.replaceAll(" ", "-")}`} download="BEBOERINFO-nr-104-september-2026.pdf">Last ned PDF</a>
-                  </div>
-                  <p>Nye utgaver kommer jevnlig, normalt fire til fem ganger i året.</p>
-                  <p>Eldre utgaver er bevart i arkivet, men vises ikke som en lang offentlig liste.</p>
-                </>
-              )}
-              {visibleLinks.length > 0 && (
-                <ul className="archive-links">
-                  {visibleLinks.map((entry, position) => {
-                    const statusId = entry.status === "ok" ? undefined : `${id}-status-${position}`;
-                    return (
-                      <li key={entry.url}>
-                        <a href={entry.url} aria-describedby={statusId}>{entry.title}</a>
-                        {statusId && (
-                          <span className="archive-link-status" id={statusId}>
-                            {entry.status === "broken" ? "Virker ikke" : "Kunne ikke bekreftes"} ({entry.note})
-                          </span>
-                        )}
-                      </li>
-                    );
-                  })}
-                </ul>
-              )}
-            </section>
-          );
-        })}
+        <section className="resident-info" id={beboerinfoSectionId} aria-labelledby="beboerinfo-tittel" tabIndex={-1}>
+          <h2 id="beboerinfo-tittel">Beboerinfo</h2>
+          <p><a href={latestIssue.url} download>Last ned siste utgave</a></p>
+          <p>Utgavene som er tilgjengelige i arkivet. Nummer 101–103 mangler foreløpig.</p>
+          <YearGroups groups={newsletters} />
+        </section>
+        <section className="resident-info" id={meetingArchiveSectionId} aria-labelledby="arsmeldinger-tittel" tabIndex={-1}>
+          <h2 id="arsmeldinger-tittel">Generalforsamlinger og årsdokumenter</h2>
+          <p>Innkallinger og andre meldinger er samlet etter møtets år. Årsmeldinger, regnskap og protokoller legges til etter hvert.</p>
+          <YearGroups groups={meetingArchive} />
+        </section>
+        {otherCategories.map(({ id, title }) => (
+          <section className="resident-info" key={id} id={id} aria-labelledby={`${id}-tittel`} tabIndex={-1}>
+            <h2 id={`${id}-tittel`}>{title}</h2>
+            <ArchiveLinks links={entries.filter((entry) => entry.category === id)} />
+          </section>
+        ))}
       </main>
       <SiteFooter back="home" />
     </>

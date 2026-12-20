@@ -1,6 +1,7 @@
 import Link from "next/link";
 import PhotoGallery from "./photo-gallery";
 import { beboerinfoSectionId, latestBeboerinfo } from "./beboerinfo";
+import { parkingRules, wasteRules } from "./resident-rules";
 import boardNotices from "./styremeldinger.json";
 import SiteFooter from "./site-footer";
 import SiteHeader, { sectionIds } from "./site-header";
@@ -37,19 +38,24 @@ export default function Home() {
           <div className="practical-grid">
             <article className="practical-card">
               <span className="practical-icon" aria-hidden="true">❄</span>
-              <h3>Brøyting og parkering</h3>
-              <p>Borettslaget organiserer brøyting i boligfeltet. Bruk oppmerkede parkeringsplasser, og hold kjøreveier og snødeponier fri.</p>
+              <h3>Brøyting</h3>
+              <p>Borettslaget organiserer brøyting i boligfeltet.</p>
+            </article>
+            <article className="practical-card">
+              <h3>Parkering</h3>
+              {parkingRules.map((rule) => <p key={rule}>{rule}</p>)}
             </article>
             <article className="practical-card">
               <span className="practical-icon" aria-hidden="true">⌂</span>
               <h3>Slettaelva grendehus</h3>
               <p>Grendehuset i boligfeltet har lokaler til møter, feiringer og andre arrangementer.</p>
+              <p>Samtlige andelseiere i Slettaelva borettslag eier en andel i Slettaelva grendehus, og så lenge årsavgift betales av den enkelte, har de rett til å leie lokalet til fordelaktige priser.</p>
               <a className="practical-action" href="https://slettaelvagrendehus.no/utleie/">Se leievilkår <span aria-hidden="true">↗</span></a>
             </article>
             <article className="practical-card">
               <span className="practical-icon" aria-hidden="true">♻</span>
               <h3>Avfall og sortering</h3>
-              <p>Hos Remiks kan du finne tømmedager for adressen din og se hvordan avfallet skal sorteres.</p>
+              {wasteRules.map((rule) => <p key={rule}>{rule}</p>)}
               <a className="practical-action" href="https://remiks.no/privat/tommekalender/">Tømmekalender hos Remiks <span aria-hidden="true">↗</span></a>
             </article>
             <article className="practical-card">

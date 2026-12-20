@@ -1,3570 +1,629 @@
 {
-  "checkedOn": "2026-12-14",
   "entries": [
-    {
-      "title": "Beboerinfoer på den gamle nettsiden",
-      "url": "https://slettabo.vefa.is/index.php/beboerinfoer/",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Beboerinfo nr 103 juni 2026",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/06/BEBOERINFO-nr-103-juni-2026.pdf",
-      "category": "beboerinfo",
-      "status": "broken",
-      "note": "HTTP 404"
-    },
-    {
-      "title": "Beboerinfo nr 102 april 2026",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/06/BEBOERINFO-nr-102-april-2026.pdf",
-      "category": "beboerinfo",
-      "status": "broken",
-      "note": "HTTP 404"
-    },
-    {
-      "title": "Beboerinfo nr 101 januar 2026",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/06/BEBOERINFO-nr-101-januar-2026.pdf",
-      "category": "beboerinfo",
-      "status": "broken",
-      "note": "HTTP 404"
-    },
     {
       "title": "Beboerinfo nr 100 november 2025",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-100.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/beboerinfo_nr_100_november_2025.pdf"
+      "year": 2025
     },
     {
       "title": "Beboerinfo nr 99 august 2025",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-099.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/beboerinfo_nr_99_august_2025.pdf"
+      "year": 2025
     },
     {
       "title": "Beboerinfo nr 98 februar 2025",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-098.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/beboerinfo_nr_98_februar_2025.pdf"
+      "year": 2025
     },
     {
       "title": "Beboerinfo nr 97 november 2024",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-097.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/beboerinfo_nr_97_november_2024.pdf"
+      "year": 2024
     },
     {
       "title": "Beboerinfo nr 96 mai 2024",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-096.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/beboerinfo_nr_96_mai_2024.pdf"
+      "year": 2024
     },
     {
       "title": "Beboerinfo nr 95 januar 2024",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-095.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/beboerinfo_nr_95_januar_2024.pdf"
+      "year": 2024
     },
     {
       "title": "Beboerinfo nr 94 november 2023",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-094.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/beboerinfo_nr_94_november_2023.pdf"
+      "year": 2023
     },
     {
       "title": "Beboerinfo nr 93 juni 2023",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-093.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/beboerinfo_nr_93_juni_2023.pdf"
+      "year": 2023
     },
     {
       "title": "Beboerinfo nr 92 februar 2023",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-092.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/beboerinfo_nr_92_februar_2023.pdf"
+      "year": 2023
     },
     {
       "title": "Beboerinfo nr 91 november 2022",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-091.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/beboerinfo_nr_91_november_2022.pdf"
+      "year": 2022
     },
     {
       "title": "Beboerinfo nr 90 juli 2022",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-090.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/beboerinfo_nr_90_juli_2022.pdf"
+      "year": 2022
     },
     {
       "title": "Beboerinfo nr 89 februar 2022",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-089.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/beboerinfo_nr_89_februar_2022.pdf"
+      "year": 2022
     },
     {
       "title": "Beboerinfo nr 88 november 2021",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-088.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/beboerinfo_nr_88_november_2021.pdf"
+      "year": 2021
     },
     {
       "title": "Beboerinfo nr 87 juni 2021",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-087.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/beboerinfo_nr_87_juni_2021.pdf"
+      "year": 2021
     },
     {
       "title": "Beboerinfo nr 86 april 2021",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-086.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/beboerinfo_nr_86_april_2021.pdf"
+      "year": 2021
     },
     {
       "title": "Beboerinfo nr 85 januar 2021",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-085.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/beboerinfo_nr_85_januar_2021.pdf"
+      "year": 2021
     },
     {
       "title": "Beboerinfo nr 84 november 2020",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-084.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/beboerinfo_nr_84_november_2020.pdf"
+      "year": 2020
     },
     {
       "title": "Beboerinfo nr 83 mai 2020",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-083.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/beboerinfo_nr_83_mai_2020.pdf"
+      "year": 2020
     },
     {
       "title": "Beboerinfo nr 82 mai 2020",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-082.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/beboerinfo_nr_82_mai_2020.pdf"
+      "year": 2020
     },
     {
       "title": "Beboerinfo nr 81 mars 2020",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-081.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/BEBOERINFO-nr-81-mars-2020.pdf"
+      "year": 2020
     },
     {
       "title": "Beboerinfo nr 80 februar 2020",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-080.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/beboerinfo_nr_80_februar_2020.pdf"
+      "year": 2020
     },
     {
       "title": "Beboerinfo nr 79 november 2019",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-079.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/beboerinfo_nr_79_november_2019.pdf"
+      "year": 2019
     },
     {
       "title": "Beboerinfo nr 78 september 2019",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-078.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/beboerinfo_nr_78_september_2019.pdf"
+      "year": 2019
     },
     {
       "title": "Beboerinfo nr 77 mai 2019",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-077.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/beboerinfo_nr_77_mai_2019.pdf"
+      "year": 2019
     },
     {
       "title": "Beboerinfo nr 76 februar 2019",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-076.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/beboerinfo_nr_76_februar_2019.pdf"
+      "year": 2019
     },
     {
       "title": "Beboerinfo nr 75 november 2018",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-075.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/beboerinfo_nr_75_november_2018.pdf"
+      "year": 2018
     },
     {
       "title": "Beboerinfo nr 74 mai 2018",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-074.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/beboerinfo_nr_74_mai_2018.pdf"
+      "year": 2018
     },
     {
       "title": "Beboerinfo nr 73 januar 2018",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-073.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/beboerinfo_nr_73_januar_2018.pdf"
+      "year": 2018
     },
     {
       "title": "Beboerinfo nr 72 august 2017",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-072.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/beboerinfo_nr_72_august_2017.pdf"
+      "year": 2017
     },
     {
       "title": "Beboerinfo nr 71 februar 2017",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-071.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/beboerinfo_nr_71_februar_2017.pdf"
+      "year": 2017
     },
     {
       "title": "Beboerinfo nr 70 desember 2016",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-070.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/beboerinfo_nr_70_desember_2016.pdf"
+      "year": 2016
     },
     {
       "title": "Beboerinfo nr 69 september 2016",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-069.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/beboerinfo_nr_69_september_2016.pdf"
+      "year": 2016
     },
     {
       "title": "Beboerinfo nr 68 april 2016",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-068.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_68_april_2016.pdf"
+      "year": 2016
     },
     {
       "title": "Beboerinfo nr 67 januar 2016",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-067.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_67_januar_2016.pdf"
+      "year": 2016
     },
     {
       "title": "Beboerinfo nr 66 desember 2015",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-066.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_66_desember_2015.pdf"
+      "year": 2015
     },
     {
       "title": "Beboerinfo nr 65 oktober 2015",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-065.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_65_oktober_2015.pdf"
+      "year": 2015
     },
     {
       "title": "Beboerinfo nr 64 september 2015",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-064.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_64_september_2015.pdf"
+      "year": 2015
     },
     {
       "title": "Beboerinfo nr 63 mai 2015",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-063.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_63_mai_2015.pdf"
+      "year": 2015
     },
     {
       "title": "Beboerinfo nr 62 februar 2015",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-062.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_62_februar_2015.pdf"
+      "year": 2015
     },
     {
       "title": "Beboerinfo nr 61 november 2014",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-061.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_61_november_2014.pdf"
+      "year": 2014
     },
     {
       "title": "Beboerinfo nr 60 september 2014",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-060.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_60_september_2014.pdf"
+      "year": 2014
     },
     {
       "title": "Beboerinfo nr 59 august 2014",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-059.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_59_august_2014.pdf"
+      "year": 2014
     },
     {
       "title": "Beboerinfo nr 58 januar 2014",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-058.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_58_januar_2014.pdf"
+      "year": 2014
     },
     {
       "title": "Beboerinfo nr 57 oktober 2013",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-057.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_57_oktober_2013.pdf"
+      "year": 2013
     },
     {
       "title": "Beboerinfo nr 56 august 2013",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-056.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_56_august_2013.pdf"
+      "year": 2013
     },
     {
       "title": "Beboerinfo nr 55 mai 2013",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-055.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_55_mai_2013.pdf"
+      "year": 2013
     },
     {
       "title": "Beboerinfo nr 54 april 2013",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-054.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_54_april_2013.pdf"
+      "year": 2013
     },
     {
       "title": "Beboerinfo nr 53 februar 2013",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-053.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_53_februar_2013.pdf"
+      "year": 2013
     },
     {
       "title": "Beboerinfo nr 52 oktober 2012",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-052.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_52_oktober_2012.pdf"
+      "year": 2012
     },
     {
       "title": "Beboerinfo nr 51 mai 2012",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-051.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_51_mai_2012.pdf"
+      "year": 2012
     },
     {
       "title": "Beboerinfo nr 50 mars 2012",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-050.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_50_mars_2012.pdf"
+      "year": 2012
     },
     {
       "title": "Beboerinfo nr 49 februar 2012",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-049.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-49-februar-2012.pdf"
+      "year": 2012
     },
     {
       "title": "Beboerinfo nr 48 desember 2011",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-048.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_48_desember_2011.pdf"
+      "year": 2011
     },
     {
       "title": "Beboerinfo nr 47 september 2011",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-047.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_47_september_2011.pdf"
+      "year": 2011
     },
     {
       "title": "Beboerinfo nr 46 juni 2011",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-046.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_46_juni_2011.pdf"
+      "year": 2011
     },
     {
       "title": "Beboerinfo nr 45 april 2011",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-045.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_45_april_2011.pdf"
+      "year": 2011
     },
     {
       "title": "Beboerinfo nr 44 januar 2011",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-044.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_44_januar_2011.pdf"
+      "year": 2011
     },
     {
       "title": "Beboerinfo nr 43 oktober 2010",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-043.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_43_oktober_2010.pdf"
+      "year": 2010
     },
     {
       "title": "Beboerinfo nr 42 juni 2010",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-042.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_42_juni_2010.pdf"
+      "year": 2010
     },
     {
       "title": "Beboerinfo nr 41 april 2010",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-041.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_41_april_2010.pdf"
+      "year": 2010
     },
     {
       "title": "Beboerinfo nr 40 februar 2010",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-040.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_40_februar_2010.pdf"
+      "year": 2010
     },
     {
       "title": "Beboerinfo nr 39 oktober 2009",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-039.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_39_oktober_2009.pdf"
+      "year": 2009
     },
     {
       "title": "Beboerinfo nr 38 september 2009",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-038.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_38_september_2009.pdf"
+      "year": 2009
     },
     {
       "title": "Beboerinfo nr 37 mai 2009",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-037.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_37_mai_2009.pdf"
+      "year": 2009
     },
     {
       "title": "Beboerinfo nr 36 januar 2009",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-036.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-36-januar-2009.pdf"
+      "year": 2009
     },
     {
       "title": "Beboerinfo nr 35 november 2008",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-035.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_35_november_2008.pdf"
+      "year": 2008
     },
     {
       "title": "Beboerinfo nr 34 oktober 2008",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-034.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_34_oktober_2008.pdf"
+      "year": 2008
     },
     {
       "title": "Beboerinfo nr 33 juni 2008",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-033.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_33_juni_2008.pdf"
+      "year": 2008
     },
     {
       "title": "Beboerinfo nr 32 mai 2008",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-032.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_32_mai_2008.pdf"
+      "year": 2008
     },
     {
       "title": "Beboerinfo nr 31 februar 2008",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-031.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_31_februar_2008.pdf"
+      "year": 2008
     },
     {
       "title": "Beboerinfo nr 30 november 2007",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-030.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_30_november_2007.pdf"
+      "year": 2007
     },
     {
       "title": "Beboerinfo nr 29 september 2007",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-029.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-29-september-2007.pdf"
+      "year": 2007
     },
     {
       "title": "Beboerinfo nr 28 mai 2007",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-028.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_28_mai_2007.pdf"
+      "year": 2007
     },
     {
       "title": "Beboerinfo nr 27 februar 2007",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-027.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_27_februar_2007.pdf"
+      "year": 2007
     },
     {
       "title": "Beboerinfo nr 26 oktober 2006",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-026.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_26_oktober_2006.pdf"
+      "year": 2006
     },
     {
       "title": "Beboerinfo nr 25 mai 2006",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-025.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_25_mai_2006.pdf"
+      "year": 2006
     },
     {
       "title": "Beboerinfo nr 24 mars 2006",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-024.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_24_mars_2006.pdf"
+      "year": 2006
     },
     {
       "title": "Beboerinfo nr 23 oktober 2005",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-023.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_23_oktober_2005.pdf"
+      "year": 2005
     },
     {
       "title": "Beboerinfo nr 22 juni 2005",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-022.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_22_juni_2005.pdf"
+      "year": 2005
     },
     {
       "title": "Beboerinfo nr 21 mars 2005",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-021.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_21_mars_2005.pdf"
+      "year": 2005
     },
     {
       "title": "Beboerinfo nr 20 februar 2005",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-020.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_20_februar_2005.pdf"
+      "year": 2005
     },
     {
       "title": "Beboerinfo nr 19 september 2004",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-019.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_19_september_2004.pdf"
+      "year": 2004
     },
     {
       "title": "Beboerinfo nr 18 mars 2004",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-018.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_18_mars_2004.pdf"
+      "year": 2004
     },
     {
       "title": "Beboerinfo nr 17 januar 2004",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-017.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_17_januar_2004.pdf"
+      "year": 2004
     },
     {
       "title": "Beboerinfo nr 16 november 2003",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-016.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_16_november_2003.pdf"
+      "year": 2003
     },
     {
       "title": "Beboerinfo nr 15 mai 2003",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-015.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_15_mai_2003.pdf"
+      "year": 2003
     },
     {
       "title": "Beboerinfo nr 14 februar 2003",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-014.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_14_februar_2003.pdf"
+      "year": 2003
     },
     {
       "title": "Beboerinfo nr 13 september 2002",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-013.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_13_september_2002.pdf"
+      "year": 2002
     },
     {
       "title": "Beboerinfo nr 12 juli 2002",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-012.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_12_juli_2002.pdf"
+      "year": 2002
     },
     {
       "title": "Beboerinfo nr 11 mars 2002",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-011.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-11-mars-2002.pdf"
+      "year": 2002
     },
     {
       "title": "Beboerinfo nr 10 januar 2002",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-010.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_10_januar_2002.pdf"
+      "year": 2002
     },
     {
       "title": "Beboerinfo nr 09 mai 2001",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-009.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_09_mai_2001.pdf"
+      "year": 2001
     },
     {
       "title": "Beboerinfo nr 08 april 2001",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-008.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_08_april_2001.pdf"
+      "year": 2001
     },
     {
       "title": "Beboerinfo nr 07 mars 2001",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-007.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_07_mars_2001.pdf"
+      "year": 2001
     },
     {
       "title": "Beboerinfo nr 06 februar 2001",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-006.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_06_februar_2001.pdf"
+      "year": 2001
     },
     {
       "title": "Beboerinfo nr 05 Januar 2001",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-005.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-05-Januar-2001.pdf"
+      "year": 2001
     },
     {
       "title": "Beboerinfo nr 04 mai 2000",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-004.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_04_mai_2000.pdf"
+      "year": 2000
     },
     {
       "title": "Beboerinfo nr 03 april 2000",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-003.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_03_april_2000.pdf"
+      "year": 2000
     },
     {
       "title": "Beboerinfo nr 02 mars 2000",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-002.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_02_mars_2000.pdf"
+      "year": 2000
     },
     {
       "title": "Beboerinfo nr 01 februar 2000",
       "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-001.pdf",
       "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_01_februar_2000.pdf"
-    },
-    {
-      "title": "Årsarkivet på den gamle nettsiden",
-      "url": "https://slettabo.vefa.is/index.php/arsberetninger/",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Årsberetning 2003",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/arsberetning03.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Årsberetning 2004",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/arsberetning_2004.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Årsberetning 2005",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/arsberetning_2005.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Årsberetning 2006",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/arsberetningsbl2006.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Årsberetning 2007",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/arsberetningsbl2007.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Årsberetning 2008",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/arsberetning_2008.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Årsberetning 2009 med regnskap",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/sakspapirer2010generalforsamlingslettaelva.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Årsberetning 2011 med regnskap",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/sakspapirer_generalforsamling_2012.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Årsberetning 2012 med regnskap",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/sakspapirer_og_arsberetning_2013.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Årsberetning 2013 med regnskap",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/arsberetning_2013_med_regnskap.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Årsberetning 2014 med regnskap",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/generalforsamling2015sakspapirer.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Årsberetning 2015 med regnskap",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/arsberetning_og_regnskap_2015.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Årsberetning 2016 med regnskap",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/4868_001.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Årsberetning 2017 med regnskap",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Sakspapirer_generalforsamliing_Slettaelva_borettslag_2018.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Årsberetning 2018 med regnskap",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Slettaelva_innkalling_til_generalforsamling_2019.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Årsberetning 2019 med regnskap",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Generalforsamling_2020.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Årsberetning 2020 med regnskap",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/arsberetning_2020_med_regnskap.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Årsberetning 2021 med regnskap",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/rsberetning-2021-med-regnskap.pdf",
-      "category": "arsmeldinger",
-      "status": "broken",
-      "note": "HTTP 404"
-    },
-    {
-      "title": "Årsberetning 2022 med regnskap",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/arsberetning_2022_med_regnskap.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Årsberetning 2023 med regnskap",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/arsberetning-2023-med-regnskap.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Årsberetning 2024 med regnskap",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/arsberetning_2024_med_regnskap.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Årsmelding 2025 med regnskap",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Arsmelding-2025-med-regnskap.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Innkalling til ekstraordinær generalforsamling november 2014",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/cce08112014_0001_1.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Innstilling fra valgkomiteen 2012",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/valgkomiteens_innstilling_til_generalforsamlingen_i_slettaelva_borettslag_2012.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Referat ekstraordinær generalforsamling 5.6.2014",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/exor_generalforsamling_5_6_2014.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Referat ekstraordinær generalforsamling november 2014",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/2925_001.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Beregninger ekstraordinær gerneralforsamling oktober 2018",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beregninger_ekstraordinaer_gerneralforsamling_oktober_2018.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Innkalling ekstraordinær gerneralforsamling oktober 2018",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Innkalling_ekstraordinaer_gerneralforsamling_oktober_2018.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Protokoll Generalforsamling - ekstraordinær 2018 - underskrevet",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Protokoll_Generalforsamling_-_ekstraordinaer_2018_-_underskrevet.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Takstrapport ekstraordinær gerneralforsamling oktober 2018",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Takstrapport_ekstraordinaer_gerneralforsamling_oktober_2018.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Innkalling til ekstraordinær generalforsamling mai 2023",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Ekstraordinaer_Generalforsamling_mai_2023_Slettaelva_borettslag.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Referat ekstraordinær generalforsamling mai 2023",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Referat-ekstraordinr-generalforsamling-mai-2023.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Referat generalforsamling 2002",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/generalforsamling2002.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Referat generalforsamling 2003",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/generalforsamling_2003.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Referat generalforsamling 2006",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/generalforsamling2006a.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Referat generalforsamling 2007",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/generalforsamling_2007.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Referat generalforsamling 2008",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/referat_generalforsamling_2008_sbl.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Referat generalforsamling 2009",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/generalforsamling_2009.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Referat generalforsamling 2010",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/generalforsamling2010.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Referat generalforsamling 2011",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/img055.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Referat generalforsamling 2012",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/protokoll_gf_250412.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Referat generalforsamling 2013",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Protokoll-Generalforsamling-2013.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Referat generalforsamling 2014",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Protokoll-Generalforsamling-2014.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Referat generalforsamling 2015",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Protokoll-Generalforsamling-2015.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Referat generalforsamling 2016",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/arsberetning_2016_med_regnskap.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Referat generalforsamling 2017",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Protokoll_Generalforsamling_2017.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Referat generalforsamling 2018",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Protokoll_generalforsamling_2018_-_underskrevet.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Referat generalforsamling 2019",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Referat_generalforsamling_2019.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Referat generalforsamling 2020",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Referat_generalforsamling_2020.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Referat generalforsamling 2021",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Referat_generalforsamling_2021.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Referat generalforsamling 2022",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Referat_Generalforsamling_2022.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Referat generalforsamling 2023",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Referat_Generalforsamling_2023.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Referat generalforsamling 2024R",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Protokoll_generalforsamling_Slettaelva_borettslag_2024.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "eferat generalforsamling 2025",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Referat_generalforsamling_2025.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Regnskap 2003",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/regnskap03.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Regnskap 2004",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/arsregnskap_2004.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Regnskap 2005",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/arsregnskap_2005.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Regnskap 2006",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/arsregnskap06.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Regnskap 2007",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/regnskapsbl2007.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Regnskap 2008",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/regnskap_20081.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Regnskap 2010",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/regnskap2010.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Revisjonsberetning 2004",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/revisjonsberetning_2004.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Revisjonsberetning 2005",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/revisjonsberetning_2005.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Revisjonsberetning 2006",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/revisjonsberetning_2006.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Revisjonsberetning 2007",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/revisorattestsbl2007.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Revisjonsberetning 2008",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/revisjonsberetning_2008.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Valgkomiteinnstilling 2010",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/valgkomite2010.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Annen informasjon på den gamle nettsiden",
-      "url": "https://slettabo.vefa.is/index.php/annen-informasjon/",
-      "category": "annet",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Viktige vedtak",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Viktige_vedtak_2020.pdf",
-      "category": "annet",
-      "status": "ok",
-      "note": ""
+      "year": 2000
     },
     {
       "title": "Radon - informasjon",
       "url": "/slettabo/dokumenter/radon-informasjon.pdf",
-      "category": "annet",
-      "status": "ok",
-      "note": "Lokal kopi hentet fra arkivet.",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/radoninformasjon.pdf"
-    },
-    {
-      "title": "home",
-      "url": "https://slettabo.vefa.is/index.php/home/",
-      "category": "sider",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Beboerinfoer",
-      "url": "https://slettabo.vefa.is/index.php/arkiv/",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "BILDER",
-      "url": "https://slettabo.vefa.is/index.php/bilder/",
-      "category": "sider",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Bilder av boligene",
-      "url": "https://slettabo.vefa.is/index.php/bilder-av-boligene/",
-      "category": "sider",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Medlemsbilder",
-      "url": "https://slettabo.vefa.is/index.php/medlemsbilder/",
-      "category": "sider",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "OM OSS",
-      "url": "https://slettabo.vefa.is/index.php/om-oss/",
-      "category": "sider",
-      "status": "ok",
-      "note": ""
+      "category": "annet"
     },
     {
       "title": "Reglement",
       "url": "/slettabo/arkiv/reglement/",
-      "category": "reglement",
-      "status": "ok",
-      "note": "Lokal kopi hentet fra arkivet.",
-      "sourceUrl": "https://slettabo.vefa.is/index.php/reglement/"
-    },
-    {
-      "title": "Sample Page",
-      "url": "https://slettabo.vefa.is/index.php/sample-page/",
-      "category": "sider",
-      "status": "ok",
-      "note": ""
+      "category": "reglement"
     },
     {
       "title": "Vedtekter",
       "url": "/slettabo/arkiv/vedtekter/",
-      "category": "vedtekter",
-      "status": "ok",
-      "note": "Lokal kopi hentet fra arkivet.",
-      "sourceUrl": "https://slettabo.vefa.is/index.php/vedtekter/"
-    },
-    {
-      "title": "Generalforsamling 2026",
-      "url": "https://slettabo.vefa.is/index.php/2025/04/12/generalforsamling-2026/",
-      "category": "innlegg",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Generalforsamling 2025",
-      "url": "https://slettabo.vefa.is/index.php/2024/04/12/generalforsamling-2025/",
-      "category": "innlegg",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Innkalling til ekstraordinær generalforsamling, mai 2023",
-      "url": "https://slettabo.vefa.is/index.php/2023/05/25/innkalling-til-ekstraordinaer-generalforsamling-mai-2023/",
-      "category": "innlegg",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Innkalling til generalforsamling",
-      "url": "https://slettabo.vefa.is/index.php/2023/04/28/innkalling-til-generalforsamling/",
-      "category": "innlegg",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Vedlagt innkalling til Generalforsamling.",
-      "url": "https://slettabo.vefa.is/index.php/2021/04/07/vedlagt-innkalling-til-generalforsamling-2/",
-      "category": "innlegg",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Vedlagt innkalling til Generalforsamling",
-      "url": "https://slettabo.vefa.is/index.php/2021/04/07/vedlagt-innkalling-til-generalforsamling/",
-      "category": "innlegg",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Generalforsamling 2021",
-      "url": "https://slettabo.vefa.is/index.php/2021/02/01/generalforsamling-2021/",
-      "category": "innlegg",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Generalforsamling utsatt",
-      "url": "https://slettabo.vefa.is/index.php/2020/03/26/generalforsamling-utsatt/",
-      "category": "innlegg",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Generalforsamling i Slettaelva borettslag 2019",
-      "url": "https://slettabo.vefa.is/index.php/2019/03/26/generalforsamling-i-slettaelva-borettslag-2019/",
-      "category": "innlegg",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Generalforsamling 2019",
-      "url": "https://slettabo.vefa.is/index.php/2019/02/07/generalforsamling-2019/",
-      "category": "innlegg",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Generalforsamling 2018, innkalling og saksliste",
-      "url": "https://slettabo.vefa.is/index.php/2018/03/25/generalforsamling-2018-innkalling-og-saksliste/",
-      "category": "innlegg",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Generalforsamling 2018 og Valg 2018",
-      "url": "https://slettabo.vefa.is/index.php/2018/01/23/generalforsamling-2018-og-valg-2018/",
-      "category": "innlegg",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Dugnad i dag 24.5.2017",
-      "url": "https://slettabo.vefa.is/index.php/2017/05/23/dugnad-i-dag-24-5-2017/",
-      "category": "innlegg",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Generalforsamling 2017",
-      "url": "https://slettabo.vefa.is/index.php/2017/02/28/generalforsamling-2017/",
-      "category": "innlegg",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Valg 2017",
-      "url": "https://slettabo.vefa.is/index.php/2017/01/03/valg-2017/",
-      "category": "innlegg",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Sjekk de nye veggene!",
-      "url": "https://slettabo.vefa.is/index.php/2015/09/11/sjekk-de-nye-veggene/",
-      "category": "innlegg",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Renovering av vegger i 2015",
-      "url": "https://slettabo.vefa.is/index.php/2014/11/10/renovering-av-vegger-i-2015/",
-      "category": "innlegg",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Husleie 2014",
-      "url": "https://slettabo.vefa.is/index.php/2013/10/25/husleie-2014/",
-      "category": "innlegg",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Grendehus",
-      "url": "https://slettabo.vefa.is/index.php/2013/10/25/grendehus/",
-      "category": "innlegg",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Brøyting",
-      "url": "https://slettabo.vefa.is/index.php/2013/10/25/broyting/",
-      "category": "innlegg",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Fibernett",
-      "url": "https://slettabo.vefa.is/index.php/2013/10/25/fibernett/",
-      "category": "innlegg",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Stopp i kutting av trær",
-      "url": "https://slettabo.vefa.is/index.php/2013/09/05/stopp-i-kutting-av-traer/",
-      "category": "innlegg",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Dugnad i fjæra",
-      "url": "https://slettabo.vefa.is/index.php/2013/08/14/dugnad-i-fjaera/",
-      "category": "innlegg",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Ligningstakst 2012",
-      "url": "https://slettabo.vefa.is/index.php/2013/04/14/ligningstakst-2012/",
-      "category": "innlegg",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Snø",
-      "url": "https://slettabo.vefa.is/index.php/2013/04/07/sno/",
-      "category": "innlegg",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Sakspapirer til generalforsamlingen 2013",
-      "url": "https://slettabo.vefa.is/index.php/2013/02/18/sakspapirer-til-generalforsamlingen-2013/",
-      "category": "innlegg",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Husleie/fellesutgifter 2013",
-      "url": "https://slettabo.vefa.is/index.php/2012/11/18/husleie-fellesutgifter-2013/",
-      "category": "innlegg",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Omlegging av kanaler i grunnpakken 11.9.12",
-      "url": "https://slettabo.vefa.is/index.php/2012/08/26/omlegging-av-kanaler-i-grunnpakken-11-9-12/",
-      "category": "innlegg",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Fremdrift pipeprosjektet",
-      "url": "https://slettabo.vefa.is/index.php/2012/08/23/fremdrift-pipeprosjektet/",
-      "category": "innlegg",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Pipeinformasjon – priser",
-      "url": "https://slettabo.vefa.is/index.php/2012/05/28/pipeinformasjon-priser/",
-      "category": "innlegg",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Referat generalforsamling",
-      "url": "https://slettabo.vefa.is/index.php/2012/04/26/referat-generalforsamling/",
-      "category": "innlegg",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Mottak av nyheter",
-      "url": "https://slettabo.vefa.is/index.php/2012/04/18/mottak-av-nyheter/",
-      "category": "innlegg",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Valgkomiteens innstilling lagt i arkiv",
-      "url": "https://slettabo.vefa.is/index.php/2012/04/18/valgkomiteens-innstilling-lagt-i-arkiv/",
-      "category": "innlegg",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Ny status piper i borettslaget",
-      "url": "https://slettabo.vefa.is/index.php/2012/03/09/ny-status-piper-i-borettslaget/",
-      "category": "innlegg",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Generalforsamling 25.4.2012",
-      "url": "https://slettabo.vefa.is/index.php/2012/02/03/generalforsamling-25-4-2012/",
-      "category": "innlegg",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Vannsjekk 8. – 9. mars 2017",
-      "url": "https://slettabo.vefa.is/index.php/2012/02/01/vannsjekk-8-9-mars-2017/",
-      "category": "innlegg",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Ny strømavtale TBBL",
-      "url": "https://slettabo.vefa.is/index.php/2011/11/09/ny-stromavtale-tbbl/",
-      "category": "innlegg",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Referat fra generalforsamling",
-      "url": "https://slettabo.vefa.is/index.php/2011/05/03/referat-fra-generalforsamling/",
-      "category": "innlegg",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Klag på ligningsverdi",
-      "url": "https://slettabo.vefa.is/index.php/2011/02/07/klag-pa-ligningsverdi/",
-      "category": "innlegg",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Endring strømavtale",
-      "url": "https://slettabo.vefa.is/index.php/2010/04/30/endring-stromavtale/",
-      "category": "innlegg",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Generalforsamling 2010",
-      "url": "https://slettabo.vefa.is/index.php/2010/02/04/generalforsamling-2010/",
-      "category": "innlegg",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Generalforsamlingsvedtak med praktisk betydning for andelseierne",
-      "url": "https://slettabo.vefa.is/index.php/2009/04/14/generalforsamlingsvedtak-med-praktisk-betydning-for-andelseierne/",
-      "category": "innlegg",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Egenkontroll 2010",
-      "url": "https://slettabo.vefa.is/index.php/2009/02/23/egenkontroll-2010/",
-      "category": "innlegg",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Generalforsamling 2009",
-      "url": "https://slettabo.vefa.is/index.php/2009/02/23/generalforsamling-2009/",
-      "category": "innlegg",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Sørvegger og slitt maling",
-      "url": "https://slettabo.vefa.is/index.php/2008/06/06/sorvegger-og-slitt-maling/",
-      "category": "innlegg",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Informasjon om radon",
-      "url": "https://slettabo.vefa.is/index.php/2008/05/13/informasjon-om-radon/",
-      "category": "innlegg",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Årsberetning for 2007",
-      "url": "https://slettabo.vefa.is/index.php/2008/04/16/arsberetning-for-2007/",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Nye tilbud fra TBBL",
-      "url": "https://slettabo.vefa.is/index.php/2008/03/07/nye-tilbud-fra-tbbl/",
-      "category": "innlegg",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "PURRING Egenkontrollskjema 2008",
-      "url": "https://slettabo.vefa.is/index.php/2008/02/18/purring-egenkontrollskjema-2008/",
-      "category": "innlegg",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Generalforsamling i Slettaelva borettslag",
-      "url": "https://slettabo.vefa.is/index.php/2008/02/16/generalforsamling-i-slettaelva-borettslag/",
-      "category": "innlegg",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Internett",
-      "url": "https://slettabo.vefa.is/index.php/2008/01/22/internett/",
-      "category": "innlegg",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Om borettslaget",
-      "url": "https://slettabo.vefa.is/index.php/2008/01/01/om-borettslaget/",
-      "category": "innlegg",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Kontakt styret",
-      "url": "https://slettabo.vefa.is/index.php/2008/01/01/kontakt-styret/",
-      "category": "innlegg",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Årsmelding 2025 med regnskap",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/06/Arsmelding-2025-med-regnskap.pdf",
-      "category": "annet",
-      "status": "broken",
-      "note": "HTTP 404"
-    },
-    {
-      "title": "arsberetning 2022 med regnskap",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/arsberetning-2022-med-regnskap.pdf",
-      "category": "arsmeldinger",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "0-generalforsamling",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/0-generalforsamling.pdf",
-      "category": "annet",
-      "status": "ok",
-      "note": ""
+      "category": "vedtekter"
     },
     {
       "title": "Vedtekter (PDF)",
       "url": "/slettabo/dokumenter/vedtekter.pdf",
-      "category": "vedtekter",
-      "status": "ok",
-      "note": "Lokal kopi hentet fra arkivet.",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/vedtekterslettaelvaborettslag.pdf"
-    },
-    {
-      "title": "valgkomiteen_i_slettaelva_borettslagnovember_2014",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/valgkomiteen_i_slettaelva_borettslagnovember_2014.pdf",
-      "category": "annet",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Historisk strømavtale (2010)",
-      "url": "/slettabo/dokumenter/stromavtale-2010.pdf",
-      "category": "annet",
-      "status": "ok",
-      "note": "Lokal kopi hentet fra arkivet.",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/strm2010sbrl-1.pdf"
+      "category": "vedtekter"
     },
     {
       "title": "Tidligere reglement (PDF)",
       "url": "/slettabo/dokumenter/husordensregler-eldre.pdf",
-      "category": "reglement",
-      "status": "ok",
-      "note": "Lokal kopi hentet fra arkivet.",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/slettaelvaborettslagregler.pdf"
-    },
-    {
-      "title": "Radon - informasjon (PDF)",
-      "url": "/slettabo/dokumenter/radon-informasjon.pdf",
-      "category": "annet",
-      "status": "ok",
-      "note": "Lokal kopi hentet fra arkivet.",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/radoninformasjon.doc"
-    },
-    {
-      "title": "omslettaelva",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/omslettaelva.pdf",
-      "category": "annet",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "omsetning_2012",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/omsetning_2012.docx",
-      "category": "annet",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "generalforsamlingsvedtak",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/generalforsamlingsvedtak.docx",
-      "category": "annet",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Generalforsamling_2020",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Generalforsamling_2020-1.pdf",
-      "category": "annet",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "generalforsamling",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/generalforsamling.pdf",
-      "category": "annet",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Referat_generalforsamling_2025",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Referat_generalforsamling_2025-1.pdf",
-      "category": "annet",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Referat_Generalforsamling_2022",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Referat_Generalforsamling_2022-1.pdf",
-      "category": "annet",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Referat_generalforsamling_2020",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Referat_generalforsamling_2020-1.pdf",
-      "category": "annet",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "referat_generalforsamling_2015",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/referat_generalforsamling_2015.pdf",
-      "category": "annet",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "referat_generalforsamling_2008_sbl (1)",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/referat_generalforsamling_2008_sbl-1.pdf",
-      "category": "annet",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "generalforsamlingsprotokoll_2014",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/generalforsamlingsprotokoll_2014.pdf",
-      "category": "annet",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "generalforsamling2010",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/generalforsamling2010-1.pdf",
-      "category": "annet",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Årsberetning_2022_med_regnskap",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Arsberetning_2022_med_regnskap.pdf",
-      "category": "arsmeldinger",
-      "status": "broken",
-      "note": "HTTP 404"
-    },
-    {
-      "title": "arsberetning_2020_med_regnskap",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Arsberetning_2020_med_regnskap.pdf",
-      "category": "arsmeldinger",
-      "status": "broken",
-      "note": "HTTP 404"
-    },
-    {
-      "title": "valgkomiteens_innstilling_til_generalforsamlingen_i_slettaelva_borettslag_2012",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/valgkomiteens_innstilling_til_generalforsamlingen_i_slettaelva_borettslag_2012.docx",
-      "category": "annet",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "sakspapirer2010generalforsamlingslettaelva (1)",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/sakspapirer2010generalforsamlingslettaelva-1.pdf",
-      "category": "annet",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "rseretningslettaelvaborettslag2010",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/rseretningslettaelvaborettslag2010.pdf",
-      "category": "annet",
-      "status": "broken",
-      "note": "HTTP 404"
-    },
-    {
-      "title": "revisjonsberetning_2008 (1)",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/revisjonsberetning_2008-1.pdf",
-      "category": "annet",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Historisk strømavtale (2010)",
-      "url": "/slettabo/dokumenter/stromavtale-2010.pdf",
-      "category": "annet",
-      "status": "ok",
-      "note": "Lokal kopi hentet fra arkivet.",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/strm2010sbrl.pdf"
-    },
-    {
-      "title": "Innkalling_og_sakspappirer_til_generalforsamling_2021",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Innkalling_og_sakspappirer_til_generalforsamling_2021.pdf",
-      "category": "annet",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "beboerinfo_nr_69_september_2016",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-069.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/beboerinfo_nr_69_september_2016.pdf"
-    },
-    {
-      "title": "BEBOERINFO nr 97 november 2024",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-097.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/BEBOERINFO-nr-97-november-2024.pdf"
-    },
-    {
-      "title": "BEBOERINFO nr 96 mai 2024",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-096.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/BEBOERINFO-nr-96-mai-2024.pdf"
-    },
-    {
-      "title": "BEBOERINFO nr 95 januar 2024",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-095.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/BEBOERINFO-nr-95-januar-2024.pdf"
-    },
-    {
-      "title": "BEBOERINFO nr 94 november 2023",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-094.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/BEBOERINFO-nr-94-november-2023.pdf"
-    },
-    {
-      "title": "BEBOERINFO nr 93 juni 2023",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-093.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/BEBOERINFO-nr-93-juni-2023.pdf"
-    },
-    {
-      "title": "BEBOERINFO nr 92 februar 2023",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-092.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/BEBOERINFO-nr-92-februar-2023.pdf"
-    },
-    {
-      "title": "BEBOERINFO nr 91 november 2022",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-091.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/BEBOERINFO-nr-91-november-2022.pdf"
-    },
-    {
-      "title": "BEBOERINFO nr 84 november 2020",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-084.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/BEBOERINFO-nr-84-november-2020.pdf"
-    },
-    {
-      "title": "BEBOERINFO nr 83 mai 2020",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-083.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/BEBOERINFO-nr-83-mai-2020.pdf"
-    },
-    {
-      "title": "BEBOERINFO nr 82 mai 2020",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-082.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/BEBOERINFO-nr-82-mai-2020.pdf"
-    },
-    {
-      "title": "BEBOERINFO nr 80 februar 2020",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-080.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/BEBOERINFO-nr-80-februar-2020.pdf"
-    },
-    {
-      "title": "BEBOERINFO nr 79 november 2019",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-079.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/BEBOERINFO-nr-79-november-2019.pdf"
-    },
-    {
-      "title": "BEBOERINFO nr 78 september 2019",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-078.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/BEBOERINFO-nr-78-september-2019.pdf"
-    },
-    {
-      "title": "BEBOERINFO nr 77 mai 2019",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-077.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/BEBOERINFO-nr-77-mai-2019.pdf"
-    },
-    {
-      "title": "BEBOERINFO nr 76 februar 2019",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-076.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/BEBOERINFO-nr-76-februar-2019.pdf"
-    },
-    {
-      "title": "BEBOERINFO nr 75 november 2018",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-075.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/BEBOERINFO-nr-75-november-2018.pdf"
-    },
-    {
-      "title": "BEBOERINFO nr 74 mai 2018",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-074.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/BEBOERINFO-nr-74-mai-2018.pdf"
-    },
-    {
-      "title": "BEBOERINFO nr 73 januar 2018",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-073.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/BEBOERINFO-nr-73-januar-2018.pdf"
-    },
-    {
-      "title": "BEBOERINFO nr 72 august 2017",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-072.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/BEBOERINFO-nr-72-august-2017.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 68 april 2016",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-068.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-68-april-2016.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 67 januar 2016",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-067.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-67-januar-2016.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 66 desember 2015",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-066.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-66-desember-2015.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 65 oktober 2015",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-065.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-65-oktober-2015.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 64 september 2015",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-064.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-64-september-2015.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 63 mai 2015",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-063.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-63-mai-2015.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 62 februar 2015",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-062.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-62-februar-2015.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 61 november 2014",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-061.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-61-november-2014.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 60 september 2014",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-060.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-60-september-2014.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 59 august 2014",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-059.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-59-august-2014.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 58 januar 2014",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-058.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-58-januar-2014.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 57 oktober 2013",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-057.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-57-oktober-2013.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 56 august 2013",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-056.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-56-august-2013.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 55 mai 2013",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-055.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-55-mai-2013.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 54 april 2013",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-054.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-54-april-2013.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 53 februar 2013",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-053.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-53-februar-2013.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 52 oktober 2012",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-052.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-52-oktober-2012.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 51 mai 2012",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-051.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-51-mai-2012.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 50 mars 2012",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-050.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-50-mars-2012.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 48 desember 2011",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-048.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-48-desember-2011.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 47 september 2011",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-047.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-47-september-2011.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 46 juni 2011",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-046.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-46-juni-2011.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 45 april 2011",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-045.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-45-april-2011.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 44 januar 2011",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-044.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-44-januar-2011.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 43 oktober 2010",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-043.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-43-oktober-2010.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 42 juni 2010",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-042.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-42-juni-2010.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 41 april 2010",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-041.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-41-april-2010.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 40 februar 2010",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-040.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-40-februar-2010.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 39 oktober 2009",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-039.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-39-oktober-2009.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 38 september 2009",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-038.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-38-september-2009.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 37 mai 2009",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-037.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-37-mai-2009.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 35 november 2008",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-035.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-35-november-2008.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 34 oktober 2008",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-034.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-34-oktober-2008.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 33 juni 2008",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-033.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-33-juni-2008.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 32 mai 2008",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-032.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-32-mai-2008.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 31 februar 2008",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-031.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-31-februar-2008.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 30 november 2007",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-030.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-30-november-2007.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 28 mai 2007",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-028.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-28-mai-2007.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 27 februar 2007",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-027.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-27-februar-2007.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 26 oktober 2006",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-026.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-26-oktober-2006.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 25 mai 2006",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-025.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-25-mai-2006.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 24 mars 2006",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-024.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-24-mars-2006.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 23 oktober 2005",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-023.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-23-oktober-2005.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 22 juni 2005",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-022.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-22-juni-2005.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 21 mars 2005",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-021.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-21-mars-2005.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 20 februar 2005",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-020.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-20-februar-2005.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 19 september 2004",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-019.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-19-september-2004.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 18 mars 2004",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-018.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-18-mars-2004.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 17 januar 2004",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-017.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-17-januar-2004.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 16 november 2003",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-016.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-16-november-2003.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 15 mai 2003",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-015.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-15-mai-2003.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 14 februar 2003",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-014.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-14-februar-2003.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 13 september 2002",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-013.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-13-september-2002.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 12 juli 2002",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-012.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-12-juli-2002.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 10 januar 2002",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-010.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-10-januar-2002.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 09 mai 2001",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-009.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-09-mai-2001.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 08 april 2001",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-008.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-08-april-2001.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 07 mars 2001",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-007.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-07-mars-2001.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 06 februar 2001",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-006.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-06-februar-2001.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 04 mai 2000",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-004.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-04-mai-2000.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 03 april 2000",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-003.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-03-april-2000.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 02 mars 2000",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-002.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-02-mars-2000.pdf"
-    },
-    {
-      "title": "Beboerinfo nr 01 februar 2000",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-001.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/2026/04/Beboerinfo-nr-01-februar-2000.pdf"
-    },
-    {
-      "title": "logo1",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/logo1-1.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "l-nl4",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-nl4-1.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "OLYMPUS DIGITAL CAMERA",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-nl2-1.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "OLYMPUS DIGITAL CAMERA",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/m-slettamaane.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Vår i gata",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-varigata.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Tinden i tåke",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-tinditake.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Spekkhoggerbesøk",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-spekk4.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Spekkhoggerbesøk",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-spekk3.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Spekkhoggerbesøk",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-spekk2.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Spekkhoggerbesøk",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-spekk1.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Brua i junisol",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-sandnessundbrua_i_junisol.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Tromsdalstinden",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-rod_tind.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Celebert besøk i Kantarellveien – Foto: Hans Petter Skog",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-rein.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Lys over Grindøya",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-over_grindoya.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Nordlys over Slettaelva",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-nl4.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Nordlys over Slettaelva",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-nl2.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Tromsdalstinden",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-manetindweb.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Lynnedslag",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-lynet.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "l-lekeplass",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-lekeplass-1.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "l-flyfoto",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-flyfoto.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Februarmåne",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-februarmane2005.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "l-dscn1792",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-dscn1792.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Sørhimmelen, 26. januar 2008",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-dsc_3404.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "l-dsc_1453",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-dsc_1453-1.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "l-dsc_1451_1",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-dsc_1451_1.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "l-dsc_1451",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-dsc_1451.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "l-dsc_1449",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-dsc_1449-1.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "l-dsc_1447",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-dsc_1447-1.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Nyttårsaften 2007",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-dsc_1140.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Barnelek",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-dsc_0352.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Remix",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-dsc_0174.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Celebert besøk i Kantarellveien",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-_gud8669.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Lekeplassen",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-lekeplass.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Boligene",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-dsc_1453.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Boligene",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-dsc_1451-1.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Boligene",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-dsc_1450.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Boligene",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-dsc_1449.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Boligene",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-dsc_1447.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "manen-over-tromso",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/manen-over-tromso.png",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "tromso_moon2",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/tromso_moon2.png",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "m-oppgradering_2015",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/m-oppgradering_2015.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "facebook_small",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/facebook_small.png",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "facebook_2015_logo_detail",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/facebook_2015_logo_detail-1.png",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "facebook_2015_logo_detail",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/facebook_2015_logo_detail.png",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "bitmap",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/bitmap.png",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "slettabo-logo-s",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/03/slettabo-logo-s-1.png",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "m-slettamaane.jpg",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/03/m-slettamaane.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "l-varigata",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/03/l-varigata.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "l-tinditake",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/03/l-tinditake.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "l-spekk4",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/03/l-spekk4.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "l-spekk3",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/03/l-spekk3.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "l-spekk2",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/03/l-spekk2.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "l-spekk1",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/03/l-spekk1.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "l-sandnessundbrua_i_junisol",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/03/l-sandnessundbrua_i_junisol.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "l-rod_tind",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/03/l-rod_tind.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "l-rein",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/03/l-rein.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "l-over_grindoya",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/03/l-over_grindoya.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "l-nl4",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/03/l-nl4.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "OLYMPUS DIGITAL CAMERA",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/03/l-nl2.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "l-manetindweb",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/03/l-manetindweb.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "l-lynet",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/03/l-lynet.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "l-lekeplass",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/03/l-lekeplass.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "l-flyfoto",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/03/l-flyfoto.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "l-februarmane2005",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/03/l-februarmane2005.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "l-dscn1792",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/03/l-dscn1792.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "l-dsc_3404",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/03/l-dsc_3404.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "l-dsc_1453",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/03/l-dsc_1453.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "l-dsc_1451_1",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/03/l-dsc_1451_1.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "l-dsc_1451",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/03/l-dsc_1451.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "l-dsc_1450",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/03/l-dsc_1450.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "l-dsc_1449",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/03/l-dsc_1449.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "l-dsc_1447",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/03/l-dsc_1447.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "l-dsc_1140",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/03/l-dsc_1140.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "l-dsc_0352",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/03/l-dsc_0352.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "l-dsc_0174",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/03/l-dsc_0174.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "GUNNAR DAVIDSSON",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/03/l-_gud8669.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "bak",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/03/bak.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "slettabo-logo-sm",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/03/slettabo-logo-sm.png",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "slettabo-logo-s",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/03/slettabo-logo-s.png",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "slettabo-logo",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/03/slettabo-logo-1.png",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "slettabo-logo",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/03/slettabo-logo.png",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "2925_001.pdf",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/arsberetning/2925_001.pdf",
-      "category": "arsmeldinger",
-      "status": "broken",
-      "note": "HTTP 404"
-    },
-    {
-      "title": "Beboerinfo_nr_05 Januar_2001.pdf",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-005.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_05%20Januar_2001.pdf"
-    },
-    {
-      "title": "Beboerinfo_nr_11 mars 2002.pdf",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-011.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_11%20mars%202002.pdf"
-    },
-    {
-      "title": "Beboerinfo_nr_29_september 2007.pdf",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-029.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_29_september%202007.pdf"
-    },
-    {
-      "title": "Beboerinfo_nr_36 januar 2009.pdf",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-036.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_36%20januar%202009.pdf"
-    },
-    {
-      "title": "Beboerinfo_nr_49 februar_2012.pdf",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-049.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/Beboerinfo_nr_49%20februar_2012.pdf"
-    },
-    {
-      "title": "beboerinfo_nr_81 mars 2020.pdf",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-081.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/beboerinfo_nr_81%20mars%202020.pdf"
-    },
-    {
-      "title": "beboerinfo_nr_85 januar_2021.pdf",
-      "url": "/slettabo/dokumenter/beboerinfo/beboerinfo-nr-085.pdf",
-      "category": "beboerinfo",
-      "status": "ok",
-      "note": "Lokal anonymisert kopi",
-      "sourceUrl": "https://slettabo.vefa.is/wp-content/uploads/acymailing/upload/beboerinfo_nr_85%20januar_2021.pdf"
-    },
-    {
-      "title": "Innlegg fra forsiden – side 2",
-      "url": "https://slettabo.vefa.is/index.php/home/?query-57-page=2",
-      "category": "oversikter",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Innlegg fra forsiden – side 3",
-      "url": "https://slettabo.vefa.is/index.php/home/?query-57-page=3",
-      "category": "oversikter",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Innlegg fra forsiden – side 11",
-      "url": "https://slettabo.vefa.is/index.php/home/?query-57-page=11",
-      "category": "oversikter",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "/index.php/category/nyheter/",
-      "url": "https://slettabo.vefa.is/index.php/category/nyheter/",
-      "category": "oversikter",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "/index.php/category/nyheter/page/2/",
-      "url": "https://slettabo.vefa.is/index.php/category/nyheter/page/2/",
-      "category": "oversikter",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "/index.php/category/nyheter/page/3/",
-      "url": "https://slettabo.vefa.is/index.php/category/nyheter/page/3/",
-      "category": "oversikter",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "/index.php/category/nyheter/page/4/",
-      "url": "https://slettabo.vefa.is/index.php/category/nyheter/page/4/",
-      "category": "oversikter",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "/index.php/category/nyheter/page/5/",
-      "url": "https://slettabo.vefa.is/index.php/category/nyheter/page/5/",
-      "category": "oversikter",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "/index.php/category/nyheter/page/6/",
-      "url": "https://slettabo.vefa.is/index.php/category/nyheter/page/6/",
-      "category": "oversikter",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "/index.php/category/nyheter/page/7/",
-      "url": "https://slettabo.vefa.is/index.php/category/nyheter/page/7/",
-      "category": "oversikter",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "/index.php/category/nyheter/page/8/",
-      "url": "https://slettabo.vefa.is/index.php/category/nyheter/page/8/",
-      "category": "oversikter",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "/index.php/category/nyheter/page/9/",
-      "url": "https://slettabo.vefa.is/index.php/category/nyheter/page/9/",
-      "category": "oversikter",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "/index.php/category/om-oss/",
-      "url": "https://slettabo.vefa.is/index.php/category/om-oss/",
-      "category": "oversikter",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "/index.php/page/10/",
-      "url": "https://slettabo.vefa.is/index.php/page/10/",
-      "category": "oversikter",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "/index.php/page/11/",
-      "url": "https://slettabo.vefa.is/index.php/page/11/",
-      "category": "oversikter",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "/index.php/page/2/",
-      "url": "https://slettabo.vefa.is/index.php/page/2/",
-      "category": "oversikter",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "/index.php/page/3/",
-      "url": "https://slettabo.vefa.is/index.php/page/3/",
-      "category": "oversikter",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "/index.php/page/4/",
-      "url": "https://slettabo.vefa.is/index.php/page/4/",
-      "category": "oversikter",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "/index.php/page/5/",
-      "url": "https://slettabo.vefa.is/index.php/page/5/",
-      "category": "oversikter",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "/index.php/page/6/",
-      "url": "https://slettabo.vefa.is/index.php/page/6/",
-      "category": "oversikter",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "/index.php/page/7/",
-      "url": "https://slettabo.vefa.is/index.php/page/7/",
-      "category": "oversikter",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "/index.php/page/8/",
-      "url": "https://slettabo.vefa.is/index.php/page/8/",
-      "category": "oversikter",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "/index.php/page/9/",
-      "url": "https://slettabo.vefa.is/index.php/page/9/",
-      "category": "oversikter",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Forsiden på den gamle nettsiden",
-      "url": "https://slettabo.vefa.is/",
-      "category": "oversikter",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Remix",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-tinditake-300x225.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Celebert besu00f8k i Kantarellveien",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-rein-251x300.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Barnelek",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-nl2-225x300.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Nyttu00e5rsaften 2007",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-spekk4-300x186.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Lynnedslag",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-varigata-300x226.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Su00f8rhimmelen, 26. januar 2008",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-spekk2-300x181.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Brua i junisol",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-spekk3-300x200.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Februarmu00e5ne",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-rod_tind-300x200.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Tromsdalstinden",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-nl4-300x225.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Lys over Grindu00f8ya",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-spekk1-300x202.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Spekkhoggerbesu00f8k",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-over_grindoya-300x192.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Nordlys over Slettaelva",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-manetindweb-300x200.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Tromsdalstinden",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-februarmane2005-225x300.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Spekkhoggerbesu00f8k",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-sandnessundbrua_i_junisol-300x198.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Spekkhoggerbesu00f8k",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-dsc_3404-300x200.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Vu00e5r i gata",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-lynet-300x173.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Spekkhoggerbesu00f8k",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-dsc_1140-300x200.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Nordlys over Slettaelva",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-dsc_0352-300x200.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Celebert besu00f8k i Kantarellveien u2013 Foto: Hans Petter Skog",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-_gud8669-300x232.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
-    },
-    {
-      "title": "Tinden i tu00e5ke",
-      "url": "https://slettabo.vefa.is/wp-content/uploads/2026/04/l-dsc_0174-300x201.jpg",
-      "category": "bilder",
-      "status": "ok",
-      "note": ""
+      "category": "reglement"
     }
   ]
 }
