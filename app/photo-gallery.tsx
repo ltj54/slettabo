@@ -31,6 +31,33 @@ import oldRowHousesInSnow from "./old-photos/18-rekkehus-i-vinterlandskap.jpg";
 import oldNewYearsEve from "./old-photos/19-nyttarsaften.jpg";
 import oldMoose from "./old-photos/20-elg-pa-besok.jpg";
 import oldYellowRowHouse from "./old-photos/21-gult-rekkehus.jpg";
+import rodeBoligerFraHagen from "./album-photos/rode-boliger-fra-hagen.webp";
+import rodeBoligerISommersol from "./album-photos/rode-boliger-i-sommersol.webp";
+import boliggateOmVinteren from "./album-photos/boliggate-om-vinteren.webp";
+import gultHusISno from "./album-photos/gult-hus-i-sno.webp";
+import rodeHusLangsVintervei from "./album-photos/rode-hus-langs-vintervei.webp";
+import fyrverkeriOverTakene from "./album-photos/fyrverkeri-over-takene.webp";
+import fyrverkeriPaHimmelen from "./album-photos/fyrverkeri-pa-himmelen.webp";
+import blaBoligMedVinterutsikt from "./album-photos/bla-bolig-med-vinterutsikt.webp";
+import fjellIMorgenlys from "./album-photos/fjell-i-morgenlys.webp";
+import boligfeltetISommersol from "./album-photos/boligfeltet-i-sommersol.webp";
+import nordlysOverBoligrekken from "./album-photos/nordlys-over-boligrekken.webp";
+import nordlysBakOpplystHus from "./album-photos/nordlys-bak-opplyst-hus.webp";
+import nordlysOverRodtHus from "./album-photos/nordlys-over-rodt-hus.webp";
+import guleBoligerISkummringen from "./album-photos/gule-boliger-i-skummringen.webp";
+import veiMotFjellene from "./album-photos/vei-mot-fjellene.webp";
+import blaBoligMedHavutsikt from "./album-photos/bla-bolig-med-havutsikt.webp";
+import stiIGrontomradet from "./album-photos/sti-i-grontomradet.webp";
+import veikryssIBoligfeltet from "./album-photos/veikryss-i-boligfeltet.webp";
+import boligerBakTraerne from "./album-photos/boliger-bak-traerne.webp";
+import rodtHusMedHvitBalkong from "./album-photos/rodt-hus-med-hvit-balkong.webp";
+import gronneBoliger from "./album-photos/gronne-boliger.webp";
+import reinVedBoligveien from "./album-photos/rein-ved-boligveien.webp";
+import snomannVedGuleHus from "./album-photos/snomann-ved-gule-hus.webp";
+import opplystBlaBoligISno from "./album-photos/opplyst-bla-bolig-i-sno.webp";
+import vinterkveldMedGatelys from "./album-photos/vinterkveld-med-gatelys.webp";
+import maneskinnOgJulelys from "./album-photos/maneskinn-og-julelys.webp";
+import nordlysOverBlaBolig from "./album-photos/nordlys-over-bla-bolig.webp";
 
 const photos = [
   { src: winterPhoto, alt: "Nordlys over snødekte boliger på Slettaelva" },
@@ -41,6 +68,33 @@ const photos = [
   { src: visitPhoto, alt: "Besøkende med hunder ved et blått hus i borettslaget" },
   { src: moonOverTromso, alt: "Måne over Tromsø sett fra Slettaelva" },
   { src: redRowHouses, alt: "Røde rekkehus i borettslaget" },
+  { src: rodeBoligerFraHagen, alt: "Røde boliger sett fra hagen" },
+  { src: rodeBoligerISommersol, alt: "Røde boliger over en grønn skråning" },
+  { src: boliggateOmVinteren, alt: "Boliggate med snø langs veien og gule hus i bakgrunnen" },
+  { src: gultHusISno, alt: "Gult hus bak en snøhaug" },
+  { src: rodeHusLangsVintervei, alt: "Røde hus langs en vintervei" },
+  { src: fyrverkeriOverTakene, alt: "Fyrverkeri over hustak med julelys" },
+  { src: fyrverkeriPaHimmelen, alt: "Fyrverkeri lyser opp himmelen over hustakene" },
+  { src: blaBoligMedVinterutsikt, alt: "Blå bolig med utsikt over snødekt landskap" },
+  { src: fjellIMorgenlys, alt: "Fjelltopp i gyllent lys over et tåkebelte" },
+  { src: boligfeltetISommersol, alt: "Utsikt over boligfeltet med blå himmel" },
+  { src: nordlysOverBoligrekken, alt: "Nordlys over en rekke opplyste boliger" },
+  { src: nordlysBakOpplystHus, alt: "Grønt nordlys bak et opplyst hus og bare greiner" },
+  { src: nordlysOverRodtHus, alt: "Grønt nordlys over et rødt hus i snøen" },
+  { src: guleBoligerISkummringen, alt: "Gule boliger med garasjer i skumringen" },
+  { src: veiMotFjellene, alt: "Boligvei med utsikt mot fjellene" },
+  { src: blaBoligMedHavutsikt, alt: "Blå bolig med hvit benk og utsikt mot sundet" },
+  { src: stiIGrontomradet, alt: "Smal sti gjennom grøntområdet ved boligfeltet" },
+  { src: veikryssIBoligfeltet, alt: "Veikryss med blå og røde boliger" },
+  { src: boligerBakTraerne, alt: "Røde og blå boliger mellom trærne" },
+  { src: rodtHusMedHvitBalkong, alt: "Rødt hus med hvit balkong ved veien" },
+  { src: gronneBoliger, alt: "Grønne boliger med hvite karmer" },
+  { src: reinVedBoligveien, alt: "Rein med stort gevir ved en boligvei" },
+  { src: snomannVedGuleHus, alt: "Snømann foran gule boliger" },
+  { src: opplystBlaBoligISno, alt: "Blå bolig med opplyste vinduer i snøen" },
+  { src: vinterkveldMedGatelys, alt: "Vinterkveld med et tre, snøfonner og opplyste boliger" },
+  { src: maneskinnOgJulelys, alt: "Månen over boliger med julelys" },
+  { src: nordlysOverBlaBolig, alt: "En grønn nordlysstripe over en blå bolig" },
   { src: oldAuroraNeighborhood, alt: "Nordlys over boligfeltet" },
   { src: oldAuroraHouse, alt: "Nordlys over et hus i boligområdet" },
   { src: oldAurora, alt: "Nordlys over Slettaelva" },
@@ -102,10 +156,10 @@ export default function PhotoGallery({ hero = false }: { readonly hero?: boolean
           <Image src={photos[current].src} alt={photos[current].alt} sizes="94vw" />
           <button className="photo-arrow photo-arrow-previous" type="button" aria-label="Forrige bilde" onClick={() => move(-1)}>←</button>
           <button className="photo-arrow photo-arrow-next" type="button" aria-label="Neste bilde" onClick={() => move(1)}>→</button>
-        </div>
-        <div className="photo-caption">
-          <p aria-live="polite"><span>{current + 1} av {photos.length}</span>{photos[current].alt}</p>
-          <button className="photo-close" type="button" onClick={() => dialog.current?.close()}>Lukk</button>
+          <div className="photo-caption">
+            <p aria-live="polite"><span>{current + 1} av {photos.length}</span>{" "}{photos[current].alt}</p>
+            <button className="photo-close" type="button" onClick={() => dialog.current?.close()}>Lukk</button>
+          </div>
         </div>
       </dialog>
     </>

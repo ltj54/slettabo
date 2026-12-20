@@ -224,10 +224,10 @@ h2 {
 .photo-arrow { position: absolute; top: 50%; transform: translateY(-50%); box-shadow: 0 0.15rem 0.65rem rgb(0 0 0 / 18%); }
 .photo-arrow-previous { left: clamp(0.6rem, 2vw, 1.25rem); }
 .photo-arrow-next { right: clamp(0.6rem, 2vw, 1.25rem); }
-.photo-caption { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.75rem 1rem; background: white; }
-.photo-caption p { display: flex; align-items: baseline; gap: 0.75rem; margin: 0; color: var(--ink); }
-.photo-caption p span { flex: 0 0 auto; color: var(--muted); font-size: 0.875rem; font-variant-numeric: tabular-nums; }
-.photo-close { border-radius: 0.2rem; font-size: 1rem; }
+.photo-caption { position: absolute; inset: auto 0 0; display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; padding: 0.5rem clamp(0.6rem, 2vw, 1.25rem); background: rgb(7 18 30 / 88%); }
+.photo-caption p { display: flex; align-items: baseline; gap: 0.75rem; margin: 0; color: white; }
+.photo-caption p span { flex: 0 0 auto; color: #e0e8ef; font-size: 0.875rem; font-variant-numeric: tabular-nums; }
+.photo-close { flex-shrink: 0; border-radius: 0.2rem; font-size: 1rem; }
 
 .resident-info {
   margin-block: clamp(1.5rem, 3.2vw, 2.6rem);
