@@ -1,6 +1,6 @@
 "use client";
 
-import Image, { type StaticImageData } from "next/image";
+import Image from "next/image";
 import { useRef, useState } from "react";
 import winterPhoto from "./nordlys-vinter.webp";
 import auroraHouse from "./nordlys-over-bolig.webp";
@@ -58,6 +58,10 @@ import opplystBlaBoligISno from "./album-photos/opplyst-bla-bolig-i-sno.webp";
 import vinterkveldMedGatelys from "./album-photos/vinterkveld-med-gatelys.webp";
 import maneskinnOgJulelys from "./album-photos/maneskinn-og-julelys.webp";
 import nordlysOverBlaBolig from "./album-photos/nordlys-over-bla-bolig.webp";
+import vedDenBlaBoden from "./album-photos/ved-den-bla-boden.webp";
+import samlingPaLekeplassen from "./album-photos/samling-pa-lekeplassen.webp";
+import veienForbiDetGronneHuset from "./album-photos/veien-forbi-det-gronne-huset.webp";
+import huskerPaLekeplassen from "./album-photos/husker-pa-lekeplassen.webp";
 
 const photos = [
   { src: winterPhoto, alt: "Nordlys over snødekte boliger på Slettaelva" },
@@ -95,6 +99,10 @@ const photos = [
   { src: vinterkveldMedGatelys, alt: "Vinterkveld med et tre, snøfonner og opplyste boliger" },
   { src: maneskinnOgJulelys, alt: "Månen over boliger med julelys" },
   { src: nordlysOverBlaBolig, alt: "En grønn nordlysstripe over en blå bolig" },
+  { src: vedDenBlaBoden, alt: "To personer ved en blå bod" },
+  { src: samlingPaLekeplassen, alt: "Folk samlet ved lekeplassen i boligfeltet" },
+  { src: veienForbiDetGronneHuset, alt: "En person på veien ved en grønn bolig" },
+  { src: huskerPaLekeplassen, alt: "Huskestativ på lekeplassen med personer i bakgrunnen" },
   { src: oldAuroraNeighborhood, alt: "Nordlys over boligfeltet" },
   { src: oldAuroraHouse, alt: "Nordlys over et hus i boligområdet" },
   { src: oldAurora, alt: "Nordlys over Slettaelva" },
@@ -118,19 +126,16 @@ const photos = [
   { src: oldYellowRowHouse, alt: "Gult rekkehus i borettslaget" },
 ];
 
-type Photo = { readonly src: StaticImageData; readonly alt: string };
-
 type PhotoGalleryProps = {
   readonly hero?: boolean;
   readonly preview?: boolean;
-  readonly draftPhotos?: readonly Photo[];
 };
 
-export default function PhotoGallery({ hero = false, preview = false, draftPhotos = [] }: PhotoGalleryProps) {
+export default function PhotoGallery({ hero = false, preview = false }: PhotoGalleryProps) {
   const dialog = useRef<HTMLDialogElement>(null);
   const trigger = useRef<HTMLButtonElement>(null);
   const [current, setCurrent] = useState(0);
-  const galleryPhotos = preview ? photos.slice(1, 4) : [...photos, ...draftPhotos];
+  const galleryPhotos = preview ? photos.slice(1, 4) : photos;
 
   if (hero) {
     return (
@@ -148,7 +153,7 @@ export default function PhotoGallery({ hero = false, preview = false, draftPhoto
     <>
       <div className={preview ? "photo-gallery photo-gallery-preview" : "photo-gallery"}>
         {galleryPhotos.map(({ src, alt }, index) => (
-          <button className="photo-trigger" key={src.src.startsWith("data:") ? alt : src.src} type="button" onClick={(event) => {
+          <button className="photo-trigger" key={src.src} type="button" onClick={(event) => {
             trigger.current = event.currentTarget;
             setCurrent(index);
             dialog.current?.showModal();
