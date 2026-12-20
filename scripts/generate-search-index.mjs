@@ -39,7 +39,7 @@ const pages = [
     title: "Kontakt styret",
     href: "/slettabo/#styret",
     category: "Nettsiden",
-    text: "Postadresse Slettaelva borettslag, Postboks 6156 Stakkevollan, 9291 Tromsø. Felles e-postadresse kommer når videresendingen er testet.",
+    text: "Forretningsadresse for Slettaelva borettslag: c/o Geir Fenes, Tirilbakken 3, 9102 Kvaløysletta. Felles e-postadresse kommer når videresendingen er testet.",
   },
   {
     title: "Om Slettaelva borettslag",

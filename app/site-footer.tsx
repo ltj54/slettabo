@@ -10,7 +10,7 @@ export default function SiteFooter({ back }: { readonly back?: "home" | "archive
       <div>
         <Link href="/om-borettslaget/">Om Slettaelva borettslag</Link>
         <p>Org.nr. 944 528 393</p>
-        <p>Postboks 6156 Stakkevollan, 9291 Tromsø</p>
+        <p>c/o Geir Fenes<br />Tirilbakken 3, 9102 Kvaløysletta</p>
       </div>
       <div className="footer-links">
         {back === "home" && <Link href="/">Til forsiden</Link>}

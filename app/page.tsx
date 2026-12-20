@@ -84,10 +84,11 @@ export default function Home() {
           <section id={sectionIds.board} aria-labelledby="styretittel" tabIndex={-1}>
             <h2 id="styretittel">Kontakt styret</h2>
             <address className="postal-address">
-              <strong>Postadresse</strong><br />
+              <strong>Forretningsadresse</strong><br />
               Slettaelva borettslag<br />
-              Postboks 6156 Stakkevollan<br />
-              9291 Tromsø
+              c/o Geir Fenes<br />
+              Tirilbakken 3<br />
+              9102 Kvaløysletta
             </address>
             <p className="section-status">Felles e-postadresse legges ut når videresendingen er testet.</p>
           </section>
