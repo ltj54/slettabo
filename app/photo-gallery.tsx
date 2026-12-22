@@ -16,7 +16,6 @@ import nordlysOverBoligrekken from "./album-photos/nordlys-over-boligrekken.webp
 import nordlysBakOpplystHus from "./album-photos/nordlys-bak-opplyst-hus.webp";
 import nordlysOverRodtHus from "./album-photos/nordlys-over-rodt-hus.webp";
 import guleBoligerISkummringen from "./album-photos/gule-boliger-i-skummringen.webp";
-import veiMotFjellene from "./album-photos/vei-mot-fjellene.webp";
 import blaBoligMedHavutsikt from "./album-photos/bla-bolig-med-havutsikt.webp";
 import stiIGrontomradet from "./album-photos/sti-i-grontomradet.webp";
 import veikryssIBoligfeltet from "./album-photos/veikryss-i-boligfeltet.webp";
@@ -33,9 +32,11 @@ import vedDenBlaBoden from "./album-photos/ved-den-bla-boden.webp";
 
 const photos = [
   { src: nordlysOverBoligrekken, alt: "Nordlys over en rekke opplyste boliger" },
+  { src: rodeBoligerISommersol, alt: "Røde boliger over en grønn skråning" },
+  { src: blaBoligMedHavutsikt, alt: "Blå bolig med hvit benk og utsikt mot sundet" },
+  { src: stiIGrontomradet, alt: "Smal sti gjennom grøntområdet ved boligfeltet" },
   { src: rowHouse, alt: "Gult rekkehus med balkong på Slettaelva" },
   { src: rodeBoligerFraHagen, alt: "Røde boliger sett fra hagen" },
-  { src: rodeBoligerISommersol, alt: "Røde boliger over en grønn skråning" },
   { src: boliggateOmVinteren, alt: "Boliggate med snø langs veien og gule hus i bakgrunnen" },
   { src: gultHusISno, alt: "Gult hus bak en snøhaug" },
   { src: rodeHusLangsVintervei, alt: "Røde hus langs en vintervei" },
@@ -46,9 +47,6 @@ const photos = [
   { src: nordlysBakOpplystHus, alt: "Grønt nordlys bak et opplyst hus og bare greiner" },
   { src: nordlysOverRodtHus, alt: "Grønt nordlys over et rødt hus i snøen" },
   { src: guleBoligerISkummringen, alt: "Gule boliger med garasjer i skumringen" },
-  { src: veiMotFjellene, alt: "Boligvei med utsikt mot fjellene" },
-  { src: blaBoligMedHavutsikt, alt: "Blå bolig med hvit benk og utsikt mot sundet" },
-  { src: stiIGrontomradet, alt: "Smal sti gjennom grøntområdet ved boligfeltet" },
   { src: veikryssIBoligfeltet, alt: "Veikryss med blå og røde boliger" },
   { src: boligerBakTraerne, alt: "Røde og blå boliger mellom trærne" },
   { src: rodtHusMedHvitBalkong, alt: "Rødt hus med hvit balkong ved veien" },
