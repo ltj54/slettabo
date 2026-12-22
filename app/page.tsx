@@ -1,6 +1,7 @@
 import Link from "next/link";
 import PhotoGallery from "./photo-gallery";
 import { beboerinfoSectionId, latestBeboerinfo } from "./beboerinfo";
+import CopyEmail from "./copy-email";
 import { parkingRules, wasteRules } from "./resident-rules";
 import boardNotices from "./styremeldinger.json";
 import SiteFooter from "./site-footer";
@@ -40,6 +41,8 @@ export default function Home() {
               <span className="practical-icon" aria-hidden="true">❄</span>
               <h3>Brøyting</h3>
               <p>Borettslaget organiserer brøyting i boligfeltet.</p>
+              <p>Det er viktig for tilfredsstillende brøyting at det ikke står biler parkert på gjesteparkeringene og utenom de godkjente parkeringsplassene ved hvert hus. Dersom brøyting skal kunne foregå ryddig for seg kan det ikke etableres platter/hekker eller annet som skaper vansker for brøytingen. Her er det viktig å huske at det må tas hensyn til sikkerhetsavstand fra brøyteskjæret på 1-2 meter avhengig av forholdene. Vær oppmerksom på at eventuelle brøyteskader på busker og gjerder er på eget ansvar dersom disse er anlagt slik at de kommer i veien for brøytingen.</p>
+              <p>Det er ikke tillatt å parkere biler eller annet som er til hinder for brøyting på gjesteparkering eller der det er snødeponi vinterstid. Det forekommer at det parkeres delvis utenfor egen carport på en slik måte at brøyting blir vanskelig eller umulig på grunn av den sikkerhetsavstanden brøyter må ha fra brøyteskjæret. Forsøk derfor å få biler helt inn i carporten og ikke parker på utsiden av carport/på veiskulder.</p>
             </article>
             <article className="practical-card">
               <h3>Parkering</h3>
@@ -56,6 +59,7 @@ export default function Home() {
               <span className="practical-icon" aria-hidden="true">♻</span>
               <h3>Avfall og sortering</h3>
               {wasteRules.map((rule) => <p key={rule}>{rule}</p>)}
+              <p>Remiks tømmer hver uke i henhold til tømmekalender hvis dunken trekkes frem til veiskulder. Renovasjonsgebyret pr dunk øker vesentlig dersom dunken trekkes frem og tømmes oftere enn 36 ganger i året. Det er derfor viktig å ikke dra ut dunken til veikanten om den kan stå en uke til, dvs om dunken er halvfull eller mindre på tømmedag.</p>
               <a className="practical-action" href="https://remiks.no/privat/tommekalender/">Tømmekalender hos Remiks <span aria-hidden="true">↗</span></a>
             </article>
             <article className="practical-card">
@@ -83,6 +87,7 @@ export default function Home() {
           </section>
           <section id={sectionIds.board} aria-labelledby="styretittel" tabIndex={-1}>
             <h2 id="styretittel">Kontakt styret</h2>
+            <CopyEmail email="post@slettabo.no" />
             <address className="postal-address">
               <strong>Forretningsadresse</strong><br />
               Slettaelva borettslag<br />
@@ -90,7 +95,6 @@ export default function Home() {
               Tirilbakken 3<br />
               9102 Kvaløysletta
             </address>
-            <p className="section-status">Felles e-postadresse legges ut når videresendingen er testet.</p>
           </section>
           <section className="archive" id={sectionIds.archive} aria-labelledby="arkiv-tittel" tabIndex={-1}>
             <h2 id="arkiv-tittel">Arkiv</h2>

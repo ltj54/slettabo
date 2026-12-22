@@ -39,7 +39,7 @@ const pages = [
     title: "Kontakt styret",
     href: "/slettabo/#styret",
     category: "Nettsiden",
-    text: "Forretningsadresse for Slettaelva borettslag: c/o Geir Fenes, Tirilbakken 3, 9102 Kvaløysletta. Felles e-postadresse kommer når videresendingen er testet.",
+    text: "Kontakt styret på post@slettabo.no. Forretningsadresse for Slettaelva borettslag: c/o Geir Fenes, Tirilbakken 3, 9102 Kvaløysletta.",
   },
   {
     title: "Om Slettaelva borettslag",

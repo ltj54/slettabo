@@ -107,7 +107,6 @@ export default function ArchivePage() {
         <section className="resident-info" id={beboerinfoSectionId} aria-labelledby="beboerinfo-tittel" tabIndex={-1}>
           <h2 id="beboerinfo-tittel">Beboerinfo</h2>
           <p><a href={latestIssue.url} download>Last ned siste utgave</a></p>
-          <p>Utgavene som er tilgjengelige i arkivet. Nummer 101–103 mangler foreløpig.</p>
           <YearGroups groups={newsletters} />
         </section>
         <section className="resident-info" id={meetingArchiveSectionId} aria-labelledby="arsmeldinger-tittel" tabIndex={-1}>

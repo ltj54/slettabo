@@ -364,13 +364,35 @@ h2 {
   font-style: normal;
 }
 
-.board .section-status {
-  margin: auto 0 0;
-  padding-top: 0.7rem;
-  border-top: 1px solid var(--line);
-  font-size: 0.875rem;
+.board .board-email { display: flex; flex-wrap: wrap; align-items: center; gap: 0 0.75rem; margin: 0.25rem 0; }
+.copy-email-button {
+  display: inline-grid;
+  place-items: center;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  padding: 0;
+  border: 1px solid var(--accent);
+  border-radius: 0.35rem;
+  background: var(--paper);
+  color: var(--accent);
+  font: inherit;
   font-weight: 650;
+  cursor: pointer;
 }
+.copy-email-button:hover { background: #f1f5f8; }
+.copy-email-icon { position: relative; width: 1.125rem; height: 1.125rem; }
+.copy-email-icon::before, .copy-email-icon::after {
+  position: absolute;
+  width: 0.8125rem;
+  height: 0.8125rem;
+  border: 1.5px solid currentColor;
+  border-radius: 0.125rem;
+  content: "";
+}
+.copy-email-icon::before { inset: 0 auto auto 0; }
+.copy-email-icon::after { inset: auto 0 0 auto; background: var(--paper); }
+.copy-email-status { flex-basis: 100%; font-size: 0.875rem; }
+.copy-email-status:not(:empty) { margin-top: 0.35rem; }
 
 .archive {
   margin-top: clamp(2rem, 4vw, 3rem);
