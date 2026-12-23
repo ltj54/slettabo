@@ -1,5 +1,20 @@
 [
   {
+    "id": "melding-generalforsamling-2027",
+    "title": "Generalforsamling 17. mars 2027",
+    "date": "2027-03-17T19:00:00+01:00",
+    "dateLabel": "Onsdag 17. mars 2027 kl. 19.00",
+    "source": "board",
+    "featured": true,
+    "excerpt": "Onsdag 17. mars kl. 19.00 på Slettaelva grendehus.",
+    "details": [
+      "Generalforsamling 2027 i Slettaelva borettslag avholdes onsdag 17.3.2027 kl. 19.00 på Slettaelva grendehus.",
+      "Innkalling til generalforsamlingen med saksliste og sakspapirer, herunder styrets årsmelding for 2026, regnskap for 2026 og innstilling fra valgkomiteen, blir sendt til andelseierne via Bonords portal «Min side» et par uker før møtet. Det vil ikke bli delt ut papirkopier på møtet. Andelseierne oppfordres til å ta med egen kopi ved behov. Vel møtt!",
+      "Dersom noen ønsker å gi fullmakt til en annen andelseier, kan fullmakten skrives slik:"
+    ],
+    "fullmakt": "Jeg gir [fullmektigens navn] fullmakt til å stemme for meg på generalforsamlingen i Slettaelva borettslag 17.3.2027.\n\nSted og dato: [sted og dato]\n\n[Andelseierens navn] (signatur)\n[Adresse]"
+  },
+  {
     "id": "melding-generalforsamling-2026",
     "title": "Generalforsamling 2026",
     "date": "2025-04-12",

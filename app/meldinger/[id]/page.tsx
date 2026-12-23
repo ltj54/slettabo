@@ -26,6 +26,7 @@ export default async function NoticePage({ params }: NoticePageProps) {
   const { id } = await params;
   const notice: Notice | undefined = boardNotices.find((item) => item.id === id);
   if (!notice) notFound();
+  const fromOldSite = notice.source !== "board";
 
   return (
     <>
@@ -33,7 +34,7 @@ export default async function NoticePage({ params }: NoticePageProps) {
       <main className="shell notice-page" id="innhold" tabIndex={-1}>
         <p><Link href="/meldinger/">← Tilbake til meldinger fra styret</Link></p>
         <article className="notice-article">
-          <p className="notice-intro">Tidligere melding fra den gamle nettsiden. Datoer og frister kan være utløpt.</p>
+          {fromOldSite && <p className="notice-intro">Tidligere melding fra den gamle nettsiden. Datoer og frister kan være utløpt.</p>}
           <h1>{notice.title}</h1>
           <time dateTime={notice.date}>{notice.dateLabel}</time>
           {(notice.details.length > 0 ? notice.details : [notice.excerpt]).map((paragraph, index) => (
@@ -43,7 +44,7 @@ export default async function NoticePage({ params }: NoticePageProps) {
             <div className="notice-proxy">
               <h2>Fullmakt</h2>
               <p>{notice.fullmakt}</p>
-              <p className="notice-anonymized">Navn og adresse i det opprinnelige eksempelet er anonymisert.</p>
+              {fromOldSite && <p className="notice-anonymized">Navn og adresse i det opprinnelige eksempelet er anonymisert.</p>}
             </div>
           )}
         </article>

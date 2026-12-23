@@ -262,6 +262,8 @@ h2 {
 .latest-news-action { display: inline-flex; align-items: center; gap: 0.6rem; min-height: 2.75rem; padding: 0.6rem 0.9rem; border-radius: 0.2rem; background: var(--navy); color: white; font-weight: 700; text-decoration: none; }
 .latest-news-archive-link { display: inline-flex; align-items: center; gap: 0.6rem; min-height: 2.75rem; font-weight: 700; }
 .latest-news-action:hover { background: var(--accent); }
+.featured-notice { margin-block-end: 1rem; background: #f1f5f8; }
+.featured-notice + .latest-news { margin-block-start: 1rem; }
 
 .practical-grid {
   display: grid;

@@ -15,7 +15,7 @@ export default function NoticesPage() {
       <SiteHeader currentPath="/meldinger/" />
       <main className="shell older-posts-page" id={sectionIds.content} tabIndex={-1}>
         <h1>Meldinger fra styret</h1>
-        <p className="notice-intro">Meldingene er hentet fra den gamle nettsiden. Datoer og frister kan være utløpt.</p>
+        <p className="notice-intro">Datoer og frister i eldre meldinger kan være utløpt.</p>
         <div className="notice-list">
           {boardNotices.slice(0, 5).map((notice) => (
             <article className="notice-card" key={notice.id}>

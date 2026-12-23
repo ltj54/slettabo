@@ -8,6 +8,9 @@ import SiteFooter from "./site-footer";
 import SiteHeader, { sectionIds } from "./site-header";
 
 export default function Home() {
+  const featuredNotice = boardNotices.find((notice) => notice.featured);
+  const otherNotices = boardNotices.filter((notice) => notice !== featuredNotice);
+
   return (
     <>
       <SiteHeader home />
@@ -24,6 +27,18 @@ export default function Home() {
             </div>
           </div>
         </section>
+        {featuredNotice && (
+          <section className="latest-news featured-notice" aria-labelledby="fremhevet-styremelding">
+            <div>
+              <p className="latest-news-label">Melding fra styret</p>
+              <h2 id="fremhevet-styremelding">{featuredNotice.title}</h2>
+              <p>{featuredNotice.excerpt}</p>
+            </div>
+            <Link className="latest-news-archive-link" href={`/meldinger/${featuredNotice.id}/`}>
+              Les hele meldingen og se eksempel på fullmakt <span aria-hidden="true">→</span>
+            </Link>
+          </section>
+        )}
         <section className="latest-news" aria-labelledby="siste-beboerinfo">
           <div>
             <p className="latest-news-label">Siste utgave</p>
@@ -73,9 +88,9 @@ export default function Home() {
         <div className="board">
           <section className="home-notices" id={sectionIds.notices} aria-labelledby="meldingstittel" tabIndex={-1}>
             <h2 id="meldingstittel">Meldinger fra styret</h2>
-            <p className="notice-intro">Tidligere meldinger fra den gamle nettsiden. Datoer og frister kan være utløpt.</p>
+            <p className="notice-intro">Datoer og frister i eldre meldinger kan være utløpt.</p>
             <div className="notice-list">
-              {boardNotices.slice(0, 3).map((notice) => (
+              {otherNotices.slice(0, 3).map((notice) => (
                 <article className="notice-card" id={notice.id} key={notice.id} tabIndex={-1}>
                   <h3><Link href={`/meldinger/${notice.id}/`}>{notice.title}</Link></h3>
                   <time dateTime={notice.date}>{notice.dateLabel}</time>
