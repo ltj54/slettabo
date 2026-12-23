@@ -2,13 +2,14 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import SiteFooter from "../../site-footer";
 import SiteHeader, { sectionIds } from "../../site-header";
+import { sitePath } from "../../site-path";
 
 export const metadata: Metadata = {
   title: "Vedtekter – Slettabo",
   description: "Vedtektene for Slettaelva borettslag.",
 };
 
-const pdfUrl = "/slettabo/dokumenter/vedtekter.pdf";
+const pdfUrl = sitePath("/dokumenter/vedtekter.pdf");
 
 export default function BylawsPage() {
   return (

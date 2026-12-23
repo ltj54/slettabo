@@ -6,6 +6,7 @@ import { parkingRules, wasteRules } from "./resident-rules";
 import boardNotices from "./styremeldinger.json";
 import SiteFooter from "./site-footer";
 import SiteHeader, { sectionIds } from "./site-header";
+import { siteBasePath, sitePath } from "./site-path";
 
 export default function Home() {
   const featuredNotice = boardNotices.find((notice) => notice.featured);
@@ -18,7 +19,7 @@ export default function Home() {
         <section className="intro" aria-labelledby="sidetittel">
           <PhotoGallery hero />
           <div className="intro-content">
-            <p className="draft">Forhåndsvisning</p>
+            {siteBasePath && <p className="draft">Forhåndsvisning</p>}
             <h1 id="sidetittel">Informasjon for beboere</h1>
             <p className="intro-summary">Praktisk informasjon, beskjeder fra styret og nyhetsbrev for beboere i Slettaelva borettslag.</p>
             <div className="intro-actions">
@@ -45,7 +46,7 @@ export default function Home() {
             <h2 id="siste-beboerinfo">{latestBeboerinfo.title}</h2>
           </div>
           <div className="latest-news-actions">
-            <a className="latest-news-action" href={`/slettabo/dokumenter/${latestBeboerinfo.filename.replaceAll(" ", "-")}`} download="BEBOERINFO-nr-104-september-2026.pdf">Last ned PDF</a>
+            <a className="latest-news-action" href={sitePath(`/dokumenter/${latestBeboerinfo.filename.replaceAll(" ", "-")}`)} download="BEBOERINFO-nr-104-september-2026.pdf">Last ned PDF</a>
             <Link className="latest-news-archive-link" href={`/arkiv/#${beboerinfoSectionId}`}>Se arkivet <span aria-hidden="true">→</span></Link>
           </div>
         </section>

@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useRef, useState } from "react";
+import { sitePath } from "./site-path";
 
 type SearchDocument = {
   title: string;
@@ -32,7 +33,7 @@ export default function SiteSearch() {
     if (documents || loadingRef.current) return;
 
     loadingRef.current = true;
-    fetch("/slettabo/search-index.json")
+    fetch(sitePath("/search-index.json"))
       .then((response) => {
         if (!response.ok) throw new Error("Search index unavailable");
         return response.json() as Promise<{ documents: SearchDocument[] }>;
@@ -106,7 +107,7 @@ export default function SiteSearch() {
                   if (result.status === "broken") {
                     resultLink = <div className="search-result unavailable">{resultLabel}</div>;
                   } else {
-                    resultLink = <a className="search-result" href={result.href} target={external ? "_blank" : undefined} rel={external ? "noreferrer" : undefined} ref={index === 0 ? firstResultRef : undefined}>{resultLabel}</a>;
+                    resultLink = <a className="search-result" href={sitePath(result.href)} target={external ? "_blank" : undefined} rel={external ? "noreferrer" : undefined} ref={index === 0 ? firstResultRef : undefined}>{resultLabel}</a>;
                   }
                   return (
                     <li key={`${result.href}-${index}`}>

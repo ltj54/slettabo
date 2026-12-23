@@ -3,6 +3,7 @@ import archiveIndex from "../arkivlenker.json";
 import { beboerinfoSectionId, latestBeboerinfo } from "../beboerinfo";
 import SiteFooter from "../site-footer";
 import SiteHeader, { sectionIds } from "../site-header";
+import { sitePath } from "../site-path";
 import boardNotices from "../styremeldinger.json";
 
 export const metadata: Metadata = {
@@ -19,7 +20,7 @@ const generalMeetingTitle = /generalforsamling|valgkomite|årsberetning|årsmeld
 const yearInTitle = /\b(20\d{2})\b/;
 const latestIssue: ArchiveLink = {
   title: latestBeboerinfo.title,
-  url: `/slettabo/dokumenter/${latestBeboerinfo.filename.replaceAll(" ", "-")}`,
+  url: `/dokumenter/${latestBeboerinfo.filename.replaceAll(" ", "-")}`,
 };
 
 function groupByYear(items: readonly (ArchiveLink & { readonly year: number })[]) {
@@ -45,7 +46,7 @@ const meetingArchive = groupByYear([
     : []),
   ...boardNotices.filter((notice) => generalMeetingTitle.test(notice.title)).map((notice) => ({
     title: notice.title,
-    url: `/slettabo/meldinger/${notice.id}/`,
+    url: `/meldinger/${notice.id}/`,
     year: Number(yearInTitle.exec(notice.title)?.[1] ?? notice.date.slice(0, 4)),
   })),
 ]);
@@ -63,7 +64,7 @@ function ArchiveLinks({ links }: { readonly links: readonly ArchiveLink[] }) {
         const pdf = link.url.endsWith(".pdf");
         return (
           <li key={link.url}>
-            <a href={link.url} target={pdf ? "_blank" : undefined} rel={pdf ? "noreferrer" : undefined}>
+            <a href={sitePath(link.url)} target={pdf ? "_blank" : undefined} rel={pdf ? "noreferrer" : undefined}>
               {link.title}
             </a>
           </li>
@@ -106,7 +107,7 @@ export default function ArchivePage() {
         </div>
         <section className="resident-info" id={beboerinfoSectionId} aria-labelledby="beboerinfo-tittel" tabIndex={-1}>
           <h2 id="beboerinfo-tittel">Beboerinfo</h2>
-          <p><a href={latestIssue.url} download>Last ned siste utgave</a></p>
+          <p><a href={sitePath(latestIssue.url)} download>Last ned siste utgave</a></p>
           <YearGroups groups={newsletters} />
         </section>
         <section className="resident-info" id={meetingArchiveSectionId} aria-labelledby="arsmeldinger-tittel" tabIndex={-1}>
