@@ -7,7 +7,7 @@ async function readVisibleText(path) {
   return [...source.matchAll(/>([^<>]+)</g)].map((match) => match[1].trim()).filter(Boolean).join(" ");
 }
 
-const homeText = await readVisibleText("../app/page.tsx");
+const homeText = (await readVisibleText("../app/page.tsx")).replace(/\bForhåndsvisning\s*/u, "");
 const archiveText = await readVisibleText("../app/arkiv/page.tsx");
 const rulesText = await readVisibleText("../app/arkiv/reglement/page.tsx");
 const pages = [
@@ -63,7 +63,7 @@ const pages = [
     title: "Reglement for Slettaelva borettslag",
     href: "/arkiv/reglement/",
     category: "Nettsiden",
-    text: `Husorden, andelseierens ansvar, nattero, støy, rus, søppel, avfall, snørydding, husdyrhold, dyrehold, hund, båndtvang, parkering, carport, egenkontroll, HMS, bygningsmessige endringer, søknad, generalforsamling, to tredjedels flertall, vinduer, takvinduer, tilbygg, arker, utebod, platting, kommunal godkjenning, befaring, luftebalkong, veranda, våtrom, trampoline. Vedtatt 2005, endret 2013, senere vedtak 2014 og 2015. Arbeidsutkast som styret må bekrefte. ${rulesText}`,
+    text: `Husorden, andelseierens ansvar, nattero, støy, rus, søppel, avfall, snørydding, husdyrhold, dyrehold, hund, båndtvang, parkering, carport, egenkontroll, HMS, bygningsmessige endringer, søknad, generalforsamling, to tredjedels flertall, vinduer, takvinduer, tilbygg, arker, utebod, platting, kommunal godkjenning, befaring, luftebalkong, veranda, våtrom, trampoline. ${rulesText}`,
   },
   {
     title: "Beboerinfo nr. 104 – september 2026",

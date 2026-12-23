@@ -21,7 +21,7 @@ export default function RulesPage() {
           <a className="intro-link" href={rulesPdf}>Se PDF-versjonen (vedtatt 2005, endret 2013)</a>
         </div>
         <section className="rules-notice" aria-label="Merknad om versjon">
-          <p><strong>Arbeidsutkast:</strong> Grunnteksten oppgir at reglementet ble vedtatt 3. mai 2005 og endret 17. april 2013. Den omtaler også vedtak fra 2014 og 2015. Styret må bekrefte at dette er en fullstendig og gjeldende samlet versjon før teksten regnes som endelig.</p>
+          <p>Grunnteksten oppgir at reglementet ble vedtatt 3. mai 2005 og endret 17. april 2013. Den omtaler også vedtak fra 2014 og 2015. Styret må fortsatt bekrefte at teksten omfatter alle gjeldende regler.</p>
         </section>
         <div className="rules-content">
           <section className="resident-info" aria-labelledby="formaal">

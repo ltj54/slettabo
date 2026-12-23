@@ -4,7 +4,7 @@ import { sectionIds } from "./site-header";
 import "./styles.css";
 
 export const metadata: Metadata = {
-  title: "Slettabo – forhåndsvisning",
+  title: "Slettaelva borettslag",
   description: "Praktisk beboerinfo, styremeldinger og nyhetsbrev for Slettaelva borettslag.",
   robots: { index: false, follow: false },
 };
